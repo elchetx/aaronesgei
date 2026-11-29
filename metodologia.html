@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Metodología de la ciencia · Cuestionario</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2eee3;--pp:#fbf9f3;--ink:#1d2a23;--mu:#66726a;--hero:#1f4d3a;--ht:#f6f1e3;--lk:#1f4d3a;--bt:#1f4d3a;--btt:#fff;--am:#e2a62b;--amb:#fbefd0;--ok:#2f7d57;--okb:#dcefe3;--no:#b5452f;--nob:#f8e0d8;--ln:#ddd6c4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101712;--pp:#1a2520;--ink:#ece8da;--mu:#9aa79e;--hero:#17382a;--lk:#8fd6ab;--bt:#5fbf8a;--btt:#0f1d16;--am:#f0b94a;--amb:#352e1d;--ok:#5fbf8a;--okb:#1b3a2a;--no:#ff9a80;--nob:#43281f;--ln:#2f3c34;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.hero{background:var(--hero);color:var(--ht);position:relative;overflow:hidden;padding:46px 20px 64px}
+.hero svg{position:absolute;right:-50px;top:-40px;width:360px;max-width:70%;pointer-events:none}
+.hi{max-width:1040px;margin:0 auto;position:relative}
+.kick{display:block;text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;font-weight:700;color:var(--am)}
+h1{font:700 clamp(2.1rem,7vw,3.6rem)/1.04 Fraunces,Georgia,"Times New Roman",serif;margin:8px 0 14px;letter-spacing:-.02em;max-width:640px}
+.hero p{max-width:540px;margin:0;opacity:.9}
+.wrap{max-width:1040px;margin:-30px auto 0;padding:0 16px 48px;display:grid;grid-template-columns:minmax(0,1fr);gap:18px;position:relative}
+@media(min-width:900px){.wrap{grid-template-columns:230px minmax(0,1fr);gap:34px}}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;align-self:start;background:var(--pp);border:1px solid var(--ln);border-radius:16px;padding:12px;margin-top:8px}
+.ov{display:flex;align-items:center;gap:10px;font-size:.82rem;font-weight:700;margin-bottom:8px}
+.pbw{flex:1;height:7px;background:var(--ln);border-radius:6px;overflow:hidden}
+.pbw i{display:block;height:100%;width:0;background:var(--am);transition:width .3s}
+#nl{list-style:none;margin:0;padding:0;display:flex;gap:6px;overflow-x:auto}
+@media(min-width:900px){#nl{flex-direction:column;overflow:visible}}
+#nl a{display:flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;color:var(--ink);font-size:.88rem;padding:6px 10px;border-radius:10px;border:1px solid transparent}
+#nl a:hover{border-color:var(--ln)}
+#nl b{font:700 .8rem Fraunces,Georgia,serif;color:var(--am);min-width:20px}
+#nl em{margin-left:auto;font-style:normal;font-size:.75rem;color:var(--mu)}
+#nl li.dn a{background:var(--okb)}
+section{margin:0 0 38px;scroll-margin-top:96px}
+.sh{display:flex;gap:14px;align-items:flex-end;margin:8px 0 10px}
+.nm{font:700 3.4rem/.8 Fraunces,Georgia,serif;color:transparent;-webkit-text-stroke:1.5px var(--am)}
+.sh h2{margin:0;font:700 1.3rem/1.2 Fraunces,Georgia,serif}
+.cnt{font-size:.78rem;color:var(--mu)}
+details{margin:8px 0 12px}
+summary{cursor:pointer;font-weight:700;font-size:.9rem;color:var(--lk)}
+details p{margin:8px 0 0;padding:12px 14px;background:var(--amb);border-left:4px solid var(--am);border-radius:4px 14px 14px 4px;font-size:.93rem}
+.q{background:var(--pp);border:1px solid var(--ln);border-radius:18px;padding:16px 16px 14px;margin:12px 0;box-shadow:0 2px 0 var(--ln)}
+.tag{display:inline-block;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--lk);background:var(--okb);padding:2px 9px;border-radius:20px;margin-bottom:8px}
+.t{margin:0 0 4px;font-weight:700;font-size:1.02rem}
+.s{margin:0 0 10px;color:var(--mu);font-size:.93rem}
+.s:empty{display:none}
+.r{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;padding:9px 12px;margin:6px 0;background:var(--bg);border-radius:12px;border:1.5px solid transparent}
+.r span{flex:1 1 55%}
+.r.g,.cl select.g{border-color:var(--ok);background:var(--okb)}
+.r.b,.cl select.b{border-color:var(--no);background:var(--nob)}
+.cr{flex-basis:100%;font-size:.86rem;color:var(--no);font-style:normal;font-weight:500}
+select,input[type=text]{font:inherit;color:var(--ink);background:var(--pp);border:1.5px solid var(--ln);border-radius:20px;padding:6px 12px;max-width:100%}
+input[type=text]{width:100%;border-radius:12px;padding:10px 14px}
+.cl{line-height:2.5}
+.cl select{margin:0 3px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{border:1.5px solid var(--ln);background:var(--bg);color:var(--ink);border-radius:20px;padding:6px 13px;font:inherit;font-size:.9rem;cursor:pointer}
+.chip:disabled{opacity:.3;cursor:default}
+.seq{min-height:44px;border:2px dashed var(--ln);border-radius:12px;padding:8px 14px;margin:10px 0}
+.o{display:block;width:100%;text-align:left;background:var(--bg);color:var(--ink);border:1.5px solid transparent;border-radius:12px;padding:10px 14px;margin:7px 0;font:inherit;cursor:pointer}
+.o:hover:not(:disabled){border-color:var(--am)}
+.o:disabled{cursor:default}
+.o.g{background:var(--okb);border-color:var(--ok)}
+.o.b{background:var(--nob);border-color:var(--no)}
+.btn{background:var(--bt);color:var(--btt);border:0;border-radius:24px;padding:9px 20px;font:inherit;font-weight:700;cursor:pointer;margin:10px 8px 0 0}
+.btn.s{background:transparent;color:var(--lk);border:1.5px solid var(--ln)}
+.fb{margin-top:10px;padding:10px 12px;border-radius:12px;font-size:.92rem}
+.fb.g{background:var(--okb)}.fb.b{background:var(--nob)}
+#res{display:none;background:var(--hero);color:var(--ht);border-radius:22px;padding:26px;margin:10px 0 20px}
+#res .big{font:700 4.2rem/1 Fraunces,Georgia,serif;margin:6px 0 0;color:var(--am)}
+#res .sm{margin:0 0 14px;opacity:.9}
+#res li{margin:9px 0}
+#res .btn{background:var(--am);color:#1d1a10}
+</style>
+</head>
+<body>
+<header class="hero">
+<svg viewBox="0 0 360 300" fill="none" aria-hidden="true"><circle cx="230" cy="130" r="120" stroke="#e2a62b" stroke-width="1.5" opacity=".55"/><circle cx="230" cy="130" r="84" stroke="#e2a62b" stroke-width="1.5" opacity=".4"/><circle cx="230" cy="130" r="48" fill="#2f7d57" opacity=".7"/><path d="M40 250 C120 170 170 270 260 200 S340 220 360 180" stroke="#f6f1e3" stroke-width="1.5" opacity=".5"/><circle cx="110" cy="205" r="7" fill="#e2a62b"/><circle cx="262" cy="200" r="5" fill="#f6f1e3" opacity=".8"/></svg>
+<div class="hi"><a href="index.html" style="display:inline-block;margin-bottom:10px;color:var(--am);text-decoration:none;font-weight:700;font-size:.85rem">← Todos los cuestionarios</a><h1>Metodología de la ciencia</h1></div>
+</header>
+<div class="wrap">
+<nav><div class="ov"><span id="pr"></span><div class="pbw"><i id="pb"></i></div></div><ul id="nl"></ul></nav>
+<main><div id="game"></div><div id="res"></div></main>
+</div>
+<script>
+const PROP=["Básica","Aplicada"],FUE=["De campo","Documental"],ENF=["Cualitativo","Cuantitativo","Mixto"],ALC=["Exploratorio","Descriptivo","Correlacional","Explicativo"],VF=["Verdadero","Falso"],PAR=["Positivista","Interpretativo","Sociocrítico","Pragmático"];
+const S=[
+{h:"Tema 1. Clasificación según su propósito (básica o aplicada)",n:"Básica: es la investigación teórica. Busca ampliar el conocimiento creando nuevas teorías por medio de la abstracción y el análisis, sin buscar una aplicación inmediata; su resultado es conocimiento científico teórico. Toda investigación teórica es básica. Aplicada: realiza una intervención (por ejemplo una encuesta o un experimento) para conocer un fenómeno social o natural, usando el conocimiento teórico ya existente para atender algo concreto.",q:[
+{k:"r",t:"Clasifica cada situación según el propósito de la investigación",o:PROP,r:[["Crear una teoría nueva por medio de la abstracción y el análisis","Básica"],["Aplicar una encuesta para conocer un fenómeno social","Aplicada"],["Realizar un experimento para conocer un fenómeno natural","Aplicada"],["Generar únicamente conocimiento científico teórico","Básica"]]},
+{k:"r",t:"Verdadero o falso",o:VF,r:[["La investigación básica genera conocimiento científico teórico.","Verdadero"],["La investigación aplicada realiza una intervención (encuesta, experimento) para conocer un fenómeno.","Verdadero"],["La investigación básica interviene en el fenómeno para conocerlo.","Falso"],["Una investigación teórica que crea nuevas teorías es aplicada.","Falso"]]}]},
+{h:"Tema 2. Tipo de investigación según las fuentes de datos",n:"De campo: los datos se obtienen directamente (entrevista, encuesta, experimento). Documental: los datos salen de libros, compendios, artículos y otros materiales de investigación.",q:[
+{k:"r",t:"¿Dónde se obtienen los datos? Clasifica cada fuente",o:FUE,r:[["Entrevista","De campo"],["Libros y compendios","Documental"],["Experimento","De campo"],["Artículos de investigación","Documental"],["Encuesta","De campo"]]},
+{k:"r",t:"Verdadero o falso",o:VF,r:[["Una encuesta es una fuente de datos documental.","Falso"],["Los artículos y compendios son fuentes documentales.","Verdadero"]]}]},
+{h:"Tema 3. Enfoques metodológicos (cualitativo, cuantitativo y mixto)",n:"Cualitativo: la cualidad (experiencias, emociones, pensamientos, perspectiva de su entorno). Cuantitativo: cuántos, cantidad de datos (estadísticas, cantidad de población, de síntomas). Mixto: combina ambos.",q:[
+{k:"c",t:"Completa el texto",o:["cualitativo","cuantitativo","mixto","explicativo"],x:"El enfoque {0} se centra en la cualidad: experiencias, emociones, pensamientos y la perspectiva de la persona sobre su entorno. El enfoque {1} trabaja con cantidad de datos, como estadísticas, cantidad de población o de síntomas. El enfoque {2} combina ambos.",a:["cualitativo","cuantitativo","mixto"]},
+{k:"t",t:"Escribe el nombre del enfoque que combina el cualitativo y el cuantitativo.",a:["mixto"],m:"Enfoque mixto."}]},
+{h:"Tema 4. Tipos de investigación según el alcance",n:"Exploratorio: explora. Descriptivo: describe propiedades y características del fenómeno. Correlacional: relaciona dos o más conceptos (variables). Explicativo: explica las causas o la raíz de un problema.",q:[
+{k:"r",t:"Identifica el alcance de cada pregunta de investigación",o:ALC,r:[["¿Qué tanto se relacionan las horas de sueño con las calificaciones?","Correlacional"],["¿Qué síntomas y características presenta el insomnio en universitarios?","Descriptivo"],["¿Por qué aumentó la deserción en el primer semestre?","Explicativo"],["Primer acercamiento a un tema casi no estudiado","Exploratorio"]]},
+{k:"t",t:"Escribe el alcance de investigación que busca las causas o la raíz de un problema.",a:["explicativ"],m:"Alcance explicativo."}]},
+{h:"Tema 5. Uso del índice y del mapeo en una investigación",n:"Organiza y estructura una investigación para analizarla, desde su marco teórico hasta las conclusiones, y ver si son congruentes.",q:[
+{k:"t",t:"En una frase: ¿para qué sirven el índice y el mapeo en una investigación?",a:["congruen","estructur","organiz"],m:"Organizan y estructuran la investigación para analizarla, desde el marco teórico hasta las conclusiones, y ver si son congruentes."}]},
+{h:"Tema 6. Orden cronológico y estructural de un reporte de investigación",n:"Orden: portada, índice, resumen o sumario, palabras clave, cuerpo del documento o marco teórico, diseño de investigación, resultados, conclusiones, referencia bibliográfica y apéndices o anexos.",q:[
+{k:"o",t:"Ordena las secciones del reporte, de la primera a la última",i:["Portada","Índice","Resumen o sumario","Términos o palabras clave","Cuerpo del documento o marco teórico","Diseño de investigación","Resultados","Conclusiones o interpretación de los datos","Referencia bibliográfica","Apéndices o anexos"]},
+{k:"r",t:"¿En qué sección va cada elemento?",o:["Portada","Índice","Resumen","Resultados","Referencias","Apéndices"],r:[["Fecha y lugar en que se presenta el reporte","Portada"],["Índice de tablas y de figuras","Índice"],["Versión breve del problema, método, resultados y conclusiones","Resumen"],["Análisis descriptivos e inferenciales","Resultados"],["Fuentes ordenadas alfabéticamente en APA","Referencias"],["Descripción a mayor profundidad de ciertos materiales","Apéndices"]]},
+{k:"o",t:"Ordena los elementos de una referencia en normativa APA",i:["Apellido, Nombre","(año)","Título","Editorial y país","Tomado de…"]}]},
+{h:"Tema 7. Definiciones: planteamiento del problema, marco teórico, revisión bibliográfica y paradigma",n:"Planteamiento del problema: identifica la idea de investigación y plantea preguntas y objetivo. Marco teórico: selección de autores y teorías que se explican y amplían porque forman parte del objetivo. Paradigma: perspectiva o visión de cómo se estudia y se comprende la realidad. Revisión bibliográfica: recopilación de lecturas y datos extraídos sobre autores.",q:[
+{k:"r",t:"Relaciona cada descripción con su concepto",o:["Planteamiento del problema","Marco teórico","Paradigma","Revisión bibliográfica"],r:[["Perspectiva o visión de cómo se estudia y se comprende la realidad","Paradigma"],["Selección de autores y teorías que se explican y amplían porque forman parte del objetivo","Marco teórico"],["Recopilación de lecturas y datos extraídos sobre autores","Revisión bibliográfica"],["Identifica la idea de investigación y plantea preguntas y objetivo","Planteamiento del problema"]]}]},
+{h:"Tema 8. Ejemplos de paradigmas de investigación (casos)",n:"Positivista: la realidad es objetiva y medible (cuantitativo). Interpretativo: hay múltiples realidades y se busca comprender significados (cualitativo). Sociocrítico: busca transformar la realidad. Pragmático: combina métodos según lo que la pregunta necesite.",q:[
+{k:"r",t:"¿Desde qué paradigma se plantea cada caso?",o:PAR,r:[["Medir el rendimiento de 500 estudiantes con pruebas estandarizadas y estadísticas, partiendo de que la realidad es objetiva y medible","Positivista"],["Entrevistar a pacientes para comprender el significado que le dan a su experiencia, aceptando que hay múltiples realidades construidas","Interpretativo"],["Una comunidad escolar diagnostica sus problemas y aplica investigación-acción para transformar su situación","Sociocrítico"],["Una pregunta que exige tanto datos numéricos como entrevistas a profundidad","Pragmático"]]},
+{k:"t",t:"Escribe el paradigma que no se limita a comprender la realidad, sino que busca transformarla.",a:["sociocritic"],m:"Paradigma sociocrítico."}]},
+{h:"Repaso final. Casos que mezclan los temas 1 a 4",n:"Aquí se junta todo: para cada caso identifica fuente de datos (tema 2), enfoque (tema 3), alcance (tema 4) y propósito (tema 1).",q:[
+{k:"r",t:"Caso 1",s:"Una psicóloga entrevista a 15 pacientes para conocer sus emociones y pensamientos sobre su tratamiento. Solo busca describir cómo viven la experiencia y usará lo que encuentre para mejorar su intervención.",o:[],r:[["Fuente de datos","De campo",FUE],["Enfoque","Cualitativo",ENF],["Alcance","Descriptivo",ALC],["Propósito","Aplicada",PROP]]},
+{k:"r",t:"Caso 2",s:"Un equipo revisa libros y artículos para construir una teoría nueva sobre la memoria, solo para ampliar el conocimiento. No recolecta datos de personas ni interviene en nada.",o:[],r:[["Fuente de datos","Documental",FUE],["Propósito","Básica",PROP]]},
+{k:"r",t:"Caso 3",s:"Se aplica un cuestionario a 400 estudiantes para medir cuántos presentan ansiedad y si esto se relaciona con su rendimiento, con el fin de diseñar un programa de apoyo.",o:[],r:[["Fuente de datos","De campo",FUE],["Enfoque","Cuantitativo",ENF],["Alcance","Correlacional",ALC],["Propósito","Aplicada",PROP]]}]}
+];
+const MC=[
+[{t:"Una investigación se dedica a crear nuevas teorías por medio de la abstracción y el análisis, sin intervenir en ningún fenómeno. Según su propósito, es investigación…",o:["Básica","Aplicada","De campo","Mixta"],e:"La investigación teórica es básica: busca ampliar el conocimiento y genera conocimiento científico teórico."},
+{t:"¿Qué distingue a la investigación aplicada?",o:["Realiza una intervención (encuesta, experimento) para conocer un fenómeno social o natural","Se queda solo en la abstracción y el análisis para crear teorías","Solo revisa libros y artículos","Solo ordena las referencias"],e:"La aplicada interviene para conocer el fenómeno; crear teorías por abstracción y análisis es lo propio de la básica."}],
+[{t:"¿Cuál de estos es un ejemplo de fuente de datos de campo?",o:["Un experimento","Un compendio","Un libro","Un artículo"],e:"Entrevista, encuesta y experimento son de campo; libros, compendios y artículos son documentales."}],
+[{t:"Un estudio quiere conocer lo que una persona siente, piensa y cómo ve su entorno. ¿Qué enfoque usa?",o:["Cualitativo","Cuantitativo","Mixto","Exploratorio"],e:"El cualitativo se centra en la cualidad: experiencias, emociones, pensamientos y perspectiva."}],
+[{t:"¿Qué alcance relaciona dos o más conceptos (variables)?",o:["Correlacional","Descriptivo","Exploratorio","Explicativo"],e:"Correlacional: relaciona dos o más variables."}],
+[{t:"¿Qué se revisa con el índice y el mapeo?",o:["Que desde el marco teórico hasta las conclusiones todo sea congruente","Que la portada tenga fecha y lugar","Que la muestra sea grande","Que las referencias estén en APA"],e:"Sirven para organizar y estructurar la investigación y analizar si es congruente."}],
+[{t:"¿Qué sección va inmediatamente después de la portada?",o:["Índice","Resumen o sumario","Marco teórico","Resultados"],e:"El orden empieza con portada, índice y resumen."},
+{t:"¿Cómo deben ir las referencias bibliográficas?",o:["Ordenadas alfabéticamente y con normativa APA","Ordenadas por fecha de publicación","Sin un orden específico","En la portada"],e:"Alfabéticas y en normativa APA."}],
+[{t:"¿Qué es un paradigma de investigación?",o:["Una perspectiva o visión de cómo se estudia y se comprende la realidad","Una técnica para recopilar datos","Una lista alfabética de fuentes","Un tipo de muestra"],e:"Es la visión desde la que se estudia y comprende la realidad."}],
+[{t:"¿Qué paradigma parte de que la realidad es objetiva y medible?",o:["Positivista","Interpretativo","Sociocrítico","Pragmático"],e:"El positivista, ligado al enfoque cuantitativo."},
+{t:"¿Cuál de estas NO es un paradigma de investigación?",o:["Documental","Positivista","Interpretativo","Sociocrítico"],e:"Documental es un tipo de investigación según la fuente de datos, no un paradigma."}],
+[{t:"Se aplica un cuestionario para medir cantidad de síntomas y ver cómo se relacionan entre sí. Esta investigación es…",o:["De campo, cuantitativa y correlacional","Documental, cualitativa y descriptiva","De campo, cualitativa y explicativa","Documental, cuantitativa y exploratoria"],e:"Datos obtenidos directamente (campo), con cantidades (cuantitativo) y relacionando variables (correlacional)."}]
+];
+MC.forEach((l,i)=>l.forEach(q=>S[i].q.push({k:"m",...q})));
+function mc(q){const c=card(q.t,"Opción múltiple");c.querySelector(".a").remove();
+ sh(q.o.map((t,i)=>({t,c:i===0}))).forEach(o=>{const b=el('<button class="o"></button>');b.textContent=o.t;b.onclick=()=>{c.b.querySelectorAll(".o").forEach(x=>{x.disabled=true;if(x.textContent===q.o[0])x.classList.add("g")});if(!o.c)b.classList.add("b");end(c,q.t,o.c?1:0,o.c?"Correcto. "+q.e:"Incorrecto. Respuesta correcta: "+q.o[0]+". "+q.e,q.o[0])};c.b.appendChild(b)});return c}
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const el=h=>{const d=document.createElement("div");d.innerHTML=h;return d.firstElementChild};
+let N=0,done=0,pts=0,errs=[];const SD=[],ST=[];const SHORT=["Propósito","Fuentes de datos","Enfoques","Alcance","Índice y mapeo","El reporte","Definiciones","Paradigmas","Repaso final"],TAG={m:"Opción múltiple",c:"Completar",t:"Respuesta escrita",o:"Ordenar",r:"Clasificar o relacionar"};
+const G=document.getElementById("game");
+function upd(){document.getElementById("pr").textContent=done+" / "+N;document.getElementById("pb").style.width=(done/N*100)+"%";S.forEach((s,i)=>{if(SD[i]===undefined)return;document.getElementById("c"+i).textContent=SD[i]+"/"+ST[i];document.getElementById("sc"+i).textContent=SD[i]+" de "+ST[i]+" resueltas";document.getElementById("n"+i).classList.toggle("dn",SD[i]===ST[i])});if(done===N)fin()}
+function card(t,s){const c=el('<div class="q"><p class="t"></p><p class="s"></p><div class="b"></div><div class="a"></div><div class="fb" style="display:none"></div></div>');c.querySelector(".t").textContent=t;c.querySelector(".s").textContent=s||"";c.b=c.querySelector(".b");c.btn=el('<button class="btn">Comprobar</button>');c.querySelector(".a").appendChild(c.btn);return c}
+function end(c,t,s,msg,det){c.querySelectorAll("select,input,.chip,.o").forEach(x=>x.disabled=true);const ab=c.querySelector(".a");if(ab)ab.remove();const f=c.querySelector(".fb");f.style.display="block";f.className="fb "+(s===1?"g":"b");f.textContent=msg;done++;pts+=s;SD[c.sec]++;if(s<1)errs.push([t,det]);upd()}
+function rows(q){const c=card(q.t,q.s),R=[];
+ sh(q.r).forEach(r=>{const d=el('<div class="r"><span></span><select></select></div>');d.firstChild.textContent=r[0];const sel=d.lastChild;sel.appendChild(new Option("Elige…",""));(r[2]||q.o).forEach(o=>sel.appendChild(new Option(o,o)));c.b.appendChild(d);R.push([d,sel,r[1]])});
+ c.btn.onclick=()=>{let h=0,bad=[];R.forEach(([d,s,a])=>{const ok=s.value===a;if(ok)h++;else{bad.push(d.firstChild.textContent+": "+a);const x=el('<em class="cr"></em>');x.textContent="Correcto: "+a;d.appendChild(x)}d.classList.add(ok?"g":"b")});end(c,q.t,h/R.length,h===R.length?"Todo correcto.":h+" de "+R.length+" correctas. Las respuestas correctas aparecen en rojo bajo cada fila fallada.",bad.join(" | "))};
+ return c}
+function cloze(q){const c=card(q.t,q.s),p=el('<div class="cl"></div>'),X=[];
+ q.x.split(/\{(\d)\}/).forEach((t,i)=>{if(i%2===0)p.append(t);else{const s=document.createElement("select");s.appendChild(new Option("…",""));q.o.forEach(o=>s.appendChild(new Option(o,o)));p.append(s);X.push([s,q.a[+t]])}});
+ c.b.appendChild(p);
+ c.btn.onclick=()=>{let h=0;X.forEach(([s,a])=>{const ok=s.value===a;if(ok)h++;s.classList.add(ok?"g":"b")});end(c,q.t,h/X.length,h===X.length?"Todo correcto.":h+" de "+X.length+" correctas. En orden, las respuestas eran: "+q.a.join(", ")+".",q.a.join(", "))};
+ return c}
+function txt(q){const c=card(q.t,q.s),i=el('<input type="text" placeholder="Escribe tu respuesta">');c.b.appendChild(i);
+ c.btn.onclick=()=>{const v=norm(i.value),ok=q.a.some(r=>new RegExp(r).test(v));end(c,q.t,ok?1:0,ok?"Correcto. "+q.m:"Respuesta esperada: "+q.m,q.m)};
+ return c}
+function ord(q){const c=card(q.t,q.s),ch=el('<div class="chips"></div>'),sq=el('<div class="seq"></div>'),n=q.i.length;c.b.append(ch,sq);let pk=[];
+ const draw=()=>{sq.innerHTML="";pk.forEach((t,i)=>{const d=document.createElement("div");d.textContent=(i+1)+". "+t;sq.appendChild(d)});ch.querySelectorAll("button").forEach(b=>b.disabled=pk.includes(b.textContent))};
+ sh(q.i).forEach(t=>{const b=el('<button class="chip"></button>');b.textContent=t;b.onclick=()=>{pk.push(t);draw()};ch.appendChild(b)});
+ const rs=el('<button class="btn s">Reiniciar</button>');rs.onclick=()=>{pk=[];draw()};c.querySelector(".a").appendChild(rs);
+ c.btn.onclick=()=>{if(pk.length<n){const f=c.querySelector(".fb");f.style.display="block";f.className="fb b";f.textContent="Toca todos los elementos antes de comprobar.";return}
+  const h=pk.filter((t,i)=>t===q.i[i]).length;end(c,q.t,h/n,h===n?"Orden correcto.":h+" de "+n+" en su lugar. Orden correcto: "+q.i.join(" → "),q.i.join(" → "))};
+ return c}
+const F={m:mc,r:rows,c:cloze,t:txt,o:ord};
+const NL=document.getElementById("nl");
+S.forEach((s,i)=>{const m=s.h.match(/^(?:Tema (\d)|Repaso final)\.\s*(.*)$/),sec=document.createElement("section");sec.id="t"+i;SD[i]=0;ST[i]=s.q.length;
+ const hd=el('<div class="sh"><span class="nm"></span><div><h2></h2><span class="cnt" id="sc'+i+'"></span></div></div>');
+ hd.querySelector(".nm").textContent=m[1]?"0"+m[1]:"R";hd.querySelector("h2").textContent=m[2];sec.appendChild(hd);
+ const dt=el("<details><summary>Ver resumen del tema</summary><p></p></details>");dt.querySelector("p").textContent=s.n;sec.appendChild(dt);
+ s.q.forEach(q=>{const c=F[q.k](q);c.sec=i;const g=document.createElement("span");g.className="tag";g.textContent=q.s?"Caso":q.t==="Verdadero o falso"?"Verdadero o falso":TAG[q.k];c.insertBefore(g,c.firstChild);sec.appendChild(c);N++});
+ G.appendChild(sec);
+ const li=el('<li id="n'+i+'"><a href="#t'+i+'"><b></b><span></span><em id="c'+i+'"></em></a></li>');li.querySelector("b").textContent=m[1]?m[1]:"R";li.querySelector("span").textContent=SHORT[i];NL.appendChild(li)});
+function fin(){const p=Math.round(pts/N*100),R=document.getElementById("res");R.style.display="block";
+ R.innerHTML='<span class="kick">Resultado final</span><p class="big"></p><p class="sm"></p><div></div>';
+ R.querySelector(".big").textContent=p+"%";R.querySelector(".sm").textContent=(Math.round(pts*10)/10)+" de "+N+" puntos";
+ const L=R.lastChild;
+ if(errs.length){L.innerHTML="<b>Para repasar:</b><ul></ul>";const u=L.querySelector("ul");errs.forEach(e=>{const li=document.createElement("li");li.innerHTML="<b></b><br><span></span>";li.querySelector("b").textContent=e[0];li.querySelector("span").textContent=e[1];u.appendChild(li)})}
+ else L.textContent="Sin errores.";
+ const b=el('<button class="btn">Intentar de nuevo</button>');b.onclick=()=>location.reload();R.appendChild(b);R.scrollIntoView({behavior:"smooth"})}
+upd();
+</script>
+</body>
+</html>

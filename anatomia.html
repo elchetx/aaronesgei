@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anatomía · Cuestionario</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2eee3;--pp:#fbf9f3;--ink:#1d2a23;--mu:#66726a;--hero:#1f4d3a;--ht:#f6f1e3;--lk:#1f4d3a;--bt:#1f4d3a;--btt:#fff;--am:#e2a62b;--amb:#fbefd0;--ok:#2f7d57;--okb:#dcefe3;--no:#b5452f;--nob:#f8e0d8;--ln:#ddd6c4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101712;--pp:#1a2520;--ink:#ece8da;--mu:#9aa79e;--hero:#17382a;--lk:#8fd6ab;--bt:#5fbf8a;--btt:#0f1d16;--am:#f0b94a;--amb:#352e1d;--ok:#5fbf8a;--okb:#1b3a2a;--no:#ff9a80;--nob:#43281f;--ln:#2f3c34;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.hero{background:var(--hero);color:var(--ht);position:relative;overflow:hidden;padding:46px 20px 64px}
+.hero svg{position:absolute;right:-50px;top:-40px;width:360px;max-width:70%;pointer-events:none}
+.hi{max-width:1040px;margin:0 auto;position:relative}
+.kick{display:block;text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;font-weight:700;color:var(--am)}
+h1{font:700 clamp(2.1rem,7vw,3.6rem)/1.04 Fraunces,Georgia,"Times New Roman",serif;margin:8px 0 14px;letter-spacing:-.02em;max-width:640px}
+.hero p{max-width:540px;margin:0;opacity:.9}
+.wrap{max-width:1040px;margin:-30px auto 0;padding:0 16px 48px;display:grid;grid-template-columns:minmax(0,1fr);gap:18px;position:relative}
+@media(min-width:900px){.wrap{grid-template-columns:230px minmax(0,1fr);gap:34px}}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;align-self:start;background:var(--pp);border:1px solid var(--ln);border-radius:16px;padding:12px;margin-top:8px}
+.ov{display:flex;align-items:center;gap:10px;font-size:.82rem;font-weight:700;margin-bottom:8px}
+.pbw{flex:1;height:7px;background:var(--ln);border-radius:6px;overflow:hidden}
+.pbw i{display:block;height:100%;width:0;background:var(--am);transition:width .3s}
+#nl{list-style:none;margin:0;padding:0;display:flex;gap:6px;overflow-x:auto}
+@media(min-width:900px){#nl{flex-direction:column;overflow:visible}}
+#nl a{display:flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;color:var(--ink);font-size:.88rem;padding:6px 10px;border-radius:10px;border:1px solid transparent}
+#nl a:hover{border-color:var(--ln)}
+#nl b{font:700 .8rem Fraunces,Georgia,serif;color:var(--am);min-width:20px}
+#nl em{margin-left:auto;font-style:normal;font-size:.75rem;color:var(--mu)}
+#nl li.dn a{background:var(--okb)}
+section{margin:0 0 38px;scroll-margin-top:96px}
+.sh{display:flex;gap:14px;align-items:flex-end;margin:8px 0 10px}
+.nm{font:700 3.4rem/.8 Fraunces,Georgia,serif;color:transparent;-webkit-text-stroke:1.5px var(--am)}
+.sh h2{margin:0;font:700 1.3rem/1.2 Fraunces,Georgia,serif}
+.cnt{font-size:.78rem;color:var(--mu)}
+details{margin:8px 0 12px}
+summary{cursor:pointer;font-weight:700;font-size:.9rem;color:var(--lk)}
+details p{margin:8px 0 0;padding:12px 14px;background:var(--amb);border-left:4px solid var(--am);border-radius:4px 14px 14px 4px;font-size:.93rem}
+.q{background:var(--pp);border:1px solid var(--ln);border-radius:18px;padding:16px 16px 14px;margin:12px 0;box-shadow:0 2px 0 var(--ln)}
+.tag{display:inline-block;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--lk);background:var(--okb);padding:2px 9px;border-radius:20px;margin-bottom:8px}
+.t{margin:0 0 4px;font-weight:700;font-size:1.02rem}
+.s{margin:0 0 10px;color:var(--mu);font-size:.93rem}
+.s:empty{display:none}
+.r{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;padding:9px 12px;margin:6px 0;background:var(--bg);border-radius:12px;border:1.5px solid transparent}
+.r span{flex:1 1 55%}
+.r.g,.cl select.g{border-color:var(--ok);background:var(--okb)}
+.r.b,.cl select.b{border-color:var(--no);background:var(--nob)}
+.cr{flex-basis:100%;font-size:.86rem;color:var(--no);font-style:normal;font-weight:500}
+select,input[type=text]{font:inherit;color:var(--ink);background:var(--pp);border:1.5px solid var(--ln);border-radius:20px;padding:6px 12px;max-width:100%}
+input[type=text]{width:100%;border-radius:12px;padding:10px 14px}
+.cl{line-height:2.5}
+.cl select{margin:0 3px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{border:1.5px solid var(--ln);background:var(--bg);color:var(--ink);border-radius:20px;padding:6px 13px;font:inherit;font-size:.9rem;cursor:pointer}
+.chip:disabled{opacity:.3;cursor:default}
+.seq{min-height:44px;border:2px dashed var(--ln);border-radius:12px;padding:8px 14px;margin:10px 0}
+.o{display:block;width:100%;text-align:left;background:var(--bg);color:var(--ink);border:1.5px solid transparent;border-radius:12px;padding:10px 14px;margin:7px 0;font:inherit;cursor:pointer}
+.o:hover:not(:disabled){border-color:var(--am)}
+.o:disabled{cursor:default}
+.o.g{background:var(--okb);border-color:var(--ok)}
+.o.b{background:var(--nob);border-color:var(--no)}
+.btn{background:var(--bt);color:var(--btt);border:0;border-radius:24px;padding:9px 20px;font:inherit;font-weight:700;cursor:pointer;margin:10px 8px 0 0}
+.btn.s{background:transparent;color:var(--lk);border:1.5px solid var(--ln)}
+.fb{margin-top:10px;padding:10px 12px;border-radius:12px;font-size:.92rem}
+.fb.g{background:var(--okb)}.fb.b{background:var(--nob)}
+#res{display:none;background:var(--hero);color:var(--ht);border-radius:22px;padding:26px;margin:10px 0 20px}
+#res .big{font:700 4.2rem/1 Fraunces,Georgia,serif;margin:6px 0 0;color:var(--am)}
+#res .sm{margin:0 0 14px;opacity:.9}
+#res li{margin:9px 0}
+#res .btn{background:var(--am);color:#1d1a10}
+</style>
+</head>
+<body>
+<header class="hero">
+<svg viewBox="0 0 360 300" fill="none" aria-hidden="true"><circle cx="230" cy="130" r="120" stroke="#e2a62b" stroke-width="1.5" opacity=".55"/><circle cx="230" cy="130" r="84" stroke="#e2a62b" stroke-width="1.5" opacity=".4"/><circle cx="230" cy="130" r="48" fill="#2f7d57" opacity=".7"/><path d="M40 250 C120 170 170 270 260 200 S340 220 360 180" stroke="#f6f1e3" stroke-width="1.5" opacity=".5"/><circle cx="110" cy="205" r="7" fill="#e2a62b"/><circle cx="262" cy="200" r="5" fill="#f6f1e3" opacity=".8"/></svg>
+<div class="hi"><a href="index.html" style="display:inline-block;margin-bottom:10px;color:var(--am);text-decoration:none;font-weight:700;font-size:.85rem">← Todos los cuestionarios</a><h1>Anatomía</h1></div>
+</header>
+<div class="wrap">
+<nav><div class="ov"><span id="pr"></span><div class="pbw"><i id="pb"></i></div></div><ul id="nl"></ul></nav>
+<main><div id="game"></div><div id="res"></div></main>
+</div>
+<script>
+const VF=["Verdadero","Falso"],SN=["Sí","No"],LOB=["Frontal","Parietal","Temporal","Occipital"],SEC=["Cabeza ósea","Región cervical","Tórax","Abdomen","Pelvis","Neuroanatomía"];
+const BRAIN='<svg viewBox="0 0 300 200" role="img" aria-label="Diagrama simplificado del cerebro de lado con cuatro zonas de color y el cerebelo" style="width:100%;max-width:340px;display:block;margin:4px auto 10px"><g stroke="#555" stroke-width="1.5"><path fill="#e8707a" d="M32 105C30 50 80 18 135 20L125 105C100 110 80 120 60 135C42 128 33 118 32 105Z"/><path fill="#6fa3e0" d="M135 20C185 15 230 40 245 80L170 100L125 105Z"/><path fill="#a67ad6" d="M245 80C262 100 255 130 235 142L190 128L170 100Z"/><path fill="#f0b35a" d="M60 135C80 120 110 108 125 105L170 100L190 128C150 140 110 150 88 160C75 155 65 145 60 135Z"/><ellipse cx="225" cy="160" rx="34" ry="17" fill="#b06a6a"/><path fill="#d9b5a0" d="M180 170L196 172L190 196L176 194Z"/></g><g fill="#1d2a23" font-size="18" font-weight="700" font-family="sans-serif"><text x="68" y="75">A</text><text x="170" y="62">B</text><text x="108" y="138">C</text><text x="215" y="108">D</text></g></svg>';
+const S=[
+{h:"Tema 1. Cabeza ósea, cavidades y estructuras craneofaciales",n:"Incluye el neurocráneo (aloja y protege el encéfalo) y el viscerocráneo o macizo facial (sostiene los órganos de los sentidos y el aparato digestivo). Estructuras clave: maxilar inferior (mandíbula), fontanelas (recién nacido) y hueso esfenoides con la silla turca. Funciones: protección, masticación y fonación.",q:[
+{k:"r",t:"¿Neurocráneo o viscerocráneo?",o:["Neurocráneo","Viscerocráneo"],r:[["Aloja y protege el encéfalo","Neurocráneo"],["También se llama macizo facial","Viscerocráneo"],["Sostiene los órganos de los sentidos y el aparato digestivo","Viscerocráneo"]]},
+{k:"r",t:"Verdadero o falso",o:VF,r:[["Las fontanelas son una estructura clave del recién nacido.","Verdadero"],["La silla turca se relaciona con el hueso esfenoides.","Verdadero"],["La mandíbula es el maxilar inferior.","Verdadero"],["El neurocráneo forma el macizo facial.","Falso"]]},
+{k:"c",t:"Completa el texto",o:["neurocráneo","viscerocráneo","fontanelas","mandíbula"],x:"El {0} aloja y protege el encéfalo, mientras que el {1} es el macizo facial. En el recién nacido se observan las {2}.",a:["neurocráneo","viscerocráneo","fontanelas"]},
+{k:"t",t:"Escribe el nombre del hueso donde se encuentra la silla turca.",a:["esfenoid"],m:"Hueso esfenoides."},
+{k:"m",t:"¿Cuál de estas es una función de la cabeza ósea?",o:["Masticación","Absorción","Eliminación de desechos","Transporte de sangre"],e:"Las funciones son protección, masticación y fonación."}]},
+{h:"Tema 2. Región cervical, vísceras y canal visceral",n:"La región cervical contiene tráquea, esófago, vasos y nervios, y permite el paso de aire, alimento y flujo sanguíneo. Vísceras del cuello: glándula tiroides, glándulas paratiroides y esófago. El canal visceral contiene tráquea, esófago y estructuras vasculares; sus funciones son respiración, deglución y metabolismo.",q:[
+{k:"r",t:"¿Es una víscera del cuello?",o:SN,r:[["Glándula tiroides","Sí"],["Glándulas paratiroides","Sí"],["Esófago","Sí"],["Hígado","No"]]},
+{k:"c",t:"Completa el texto sobre el canal visceral",o:["tráquea","esófago","deglución","tiroides"],x:"El canal visceral contiene {0}, {1} y estructuras vasculares. Entre sus funciones están la respiración, la {2} y el metabolismo.",a:["tráquea","esófago","deglución"]},
+{k:"r",t:"Verdadero o falso",o:VF,r:[["La región cervical permite el paso de aire, alimento y flujo sanguíneo.","Verdadero"],["Las glándulas paratiroides se ubican en el tórax.","Falso"],["El metabolismo es una de las funciones del canal visceral.","Verdadero"]]},
+{k:"m",t:"¿Qué estructuras se mencionan en la región cervical?",o:["Tráquea, esófago, vasos y nervios","Costillas, esternón y columna","Útero, trompas y ovarios","Riñones, uréteres y vejiga"],e:"La región cervical contiene tráquea, esófago, vasos y nervios."},
+{k:"t",t:"Escribe el nombre del plexo que aparece como palabra clave de esta sección.",a:["cervical"],m:"Plexo cervical."}]},
+{h:"Tema 3. Tórax, mecánica respiratoria y cardiocirculación",n:"El tórax está formado por costillas, esternón y columna vertebral. Mecánica respiratoria: en la inspiración el diafragma se contrae y en la espiración se relaja. El corazón bombea sangre y los vasos (arterias y venas) la llevan. Palabras clave: diafragma, pleuras, aurícula, ventrículo, circulación. Funciones: transporte de sangre e intercambio gaseoso.",q:[
+{k:"r",t:"¿Inspiración o espiración?",o:["Inspiración","Espiración"],r:[["El diafragma se contrae","Inspiración"],["El diafragma se relaja","Espiración"]]},
+{k:"r",t:"¿Corazón o vasos?",o:["Corazón","Vasos"],r:[["Bombea sangre","Corazón"],["Llevan la sangre (arterias y venas)","Vasos"]]},
+{k:"c",t:"Completa el texto",o:["esternón","diafragma","pleuras","aurícula"],x:"El tórax está formado por costillas, {0} y columna vertebral. Durante la inspiración se contrae el {1}.",a:["esternón","diafragma"]},
+{k:"m",t:"¿Qué funciones se asocian al tórax y la cardiocirculación?",o:["Transporte de sangre e intercambio gaseoso","Digestión y absorción","Soporte y reproducción","Procesamiento de información y regulación interna"],e:"Transporte de sangre e intercambio gaseoso."},
+{k:"t",t:"Escribe el músculo que se contrae durante la inspiración.",a:["diafragma"],m:"El diafragma."}]},
+{h:"Tema 4. Abdomen, sistema digestivo y excreción renal",n:"El abdomen contiene órganos digestivos y urinarios. Sistema digestivo: boca, esófago, estómago, intestino delgado y grueso, hígado y páncreas. Sistema urinario: riñones, uréteres, vejiga y uretra. Palabras clave: hígado, vesícula biliar, páncreas, intestino, riñones, uretra. Funciones: digestión, absorción y eliminación de desechos.",q:[
+{k:"r",t:"Clasifica cada órgano en su sistema",o:["Sistema digestivo","Sistema urinario"],r:[["Estómago","Sistema digestivo"],["Riñones","Sistema urinario"],["Hígado","Sistema digestivo"],["Vejiga","Sistema urinario"],["Páncreas","Sistema digestivo"],["Uréteres","Sistema urinario"]]},
+{k:"o",t:"Ordena el recorrido del alimento",i:["Boca","Esófago","Estómago","Intestino delgado","Intestino grueso"]},
+{k:"o",t:"Ordena el recorrido del sistema urinario",i:["Riñones","Uréteres","Vejiga","Uretra"]},
+{k:"r",t:"Verdadero o falso",o:VF,r:[["El abdomen contiene órganos digestivos y urinarios.","Verdadero"],["Los riñones forman parte del sistema digestivo.","Falso"],["Absorción es una de las funciones de esta sección.","Verdadero"]]},
+{k:"m",t:"¿Cuál de estos órganos NO pertenece al sistema urinario?",o:["Hígado","Riñones","Uréteres","Uretra"],e:"El hígado es parte del sistema digestivo."}]},
+{h:"Tema 5. Pelvis ósea, piso pélvico y anatomía reproductiva",n:"Pelvis ósea: huesos ilíaco e isquion. Piso pélvico: músculos y tejidos que sostienen los órganos. Sistema reproductor femenino: útero, trompas, ovarios y vagina. Sistema reproductor masculino: próstata, conductos, testículos y pene. Funciones: soporte y reproducción.",q:[
+{k:"r",t:"¿Sistema reproductor femenino o masculino?",o:["Femenino","Masculino"],r:[["Útero","Femenino"],["Próstata","Masculino"],["Ovarios","Femenino"],["Testículos","Masculino"],["Trompas","Femenino"],["Pene","Masculino"]]},
+{k:"c",t:"Completa el texto",o:["ilíaco","isquion","sostienen","producen"],x:"La pelvis ósea incluye los huesos {0} e {1}. El piso pélvico está formado por músculos y tejidos que {2} los órganos.",a:["ilíaco","isquion","sostienen"]},
+{k:"m",t:"¿Qué es el piso pélvico?",o:["Músculos y tejidos que sostienen los órganos","Un hueso de la pelvis","Un órgano reproductor","Una glándula del cuello"],e:"Está formado por músculos y tejidos que sostienen los órganos."},
+{k:"m",t:"¿Qué funciones se asocian a esta sección?",o:["Soporte y reproducción","Respiración y deglución","Protección y masticación","Digestión y absorción"],e:"Soporte y reproducción."},
+{k:"t",t:"Escribe el órgano masculino que aparece como palabra clave de esta sección.",a:["prostata"],m:"Próstata."}]},
+{h:"Tema 6. Neuroanatomía integrativa e interocepción",n:"Sistema nervioso: SNC (encéfalo y médula) y SNP (nervios). Encéfalo: cerebro, cerebelo y tronco encefálico. Vías nerviosas: motoras y sensoriales. Palabras clave: cerebro, cerebelo, hipotálamo, nervios, interocepción. Funciones: procesamiento de información, control del cuerpo y regulación interna.",q:[
+{k:"r",t:"¿SNC o SNP?",o:["SNC","SNP"],r:[["Encéfalo","SNC"],["Médula","SNC"],["Nervios","SNP"]]},
+{k:"c",t:"Completa el texto",o:["cerebelo","hipotálamo","médula","nervios"],x:"El encéfalo está formado por cerebro, {0} y tronco encefálico. El SNC incluye el encéfalo y la {1}.",a:["cerebelo","médula"]},
+{k:"m",t:"¿Qué tipos de vías nerviosas hay?",o:["Motoras y sensoriales","Digestivas y urinarias","Arteriales y venosas","Óseas y musculares"],e:"Las vías nerviosas son motoras y sensoriales."},
+{k:"m",t:"¿Qué funciones se asignan a la neuroanatomía integrativa?",o:["Procesamiento de información, control del cuerpo y regulación interna","Transporte de sangre e intercambio gaseoso","Soporte y reproducción","Protección, masticación y fonación"],e:"Procesamiento de información, control del cuerpo y regulación interna."},
+{k:"t",t:"¿Qué significan las siglas SNC? Escríbelo.",a:["sistema nervioso central","nervioso central"],m:"Sistema nervioso central."}]},
+{h:"Tema 7. Lóbulos del cerebro",n:"Frontal (parte anterior): razonamiento, toma de decisiones, movimientos voluntarios, personalidad y conducta, producción del lenguaje (área de Broca). Parietal (parte superior y media): tacto, temperatura, dolor, orientación espacial y posición corporal. Temporal (parte lateral, cerca de los oídos): audición, memoria, comprensión del lenguaje (área de Wernicke), reconocimiento de sonidos y emociones. Occipital (parte posterior): visión, colores, formas y movimiento visual.",q:[
+{k:"r",t:"Identifica cada lóbulo en el diagrama",s:"Es una versión simplificada del cerebro, visto de lado.",svg:BRAIN,o:LOB,r:[["Zona A (roja)","Frontal"],["Zona B (azul)","Parietal"],["Zona C (naranja)","Temporal"],["Zona D (morada)","Occipital"]]},
+{k:"r",t:"¿Qué lóbulo realiza cada función?",o:LOB,r:[["Toma de decisiones","Frontal"],["Orientación espacial","Parietal"],["Comprensión del lenguaje (área de Wernicke)","Temporal"],["Reconocimiento de colores","Occipital"],["Producción del lenguaje (área de Broca)","Frontal"],["Sensibilidad al dolor","Parietal"],["Procesamiento auditivo","Temporal"],["Identificación del movimiento visual","Occipital"]]},
+{k:"r",t:"¿Dónde se ubica cada lóbulo?",o:LOB,r:[["Parte anterior del cerebro","Frontal"],["Parte superior y media","Parietal"],["Parte lateral, cerca de los oídos","Temporal"],["Parte posterior del cerebro","Occipital"]]},
+{k:"c",t:"Completa el texto",o:["Broca","Wernicke","frontal","temporal"],x:"El lenguaje se produce en el área de {0}, que está en el lóbulo {1}. Su comprensión depende del área de {2}.",a:["Broca","frontal","Wernicke"]},
+{k:"m",t:"¿Qué lóbulo participa en la memoria y las emociones?",o:["Temporal","Occipital","Parietal","Frontal"],e:"El temporal procesa audición, memoria, comprensión del lenguaje y participa en las emociones."},
+{k:"t",t:"Escribe el nombre del lóbulo encargado del procesamiento de la visión.",a:["occipital"],m:"Lóbulo occipital."}]},
+{h:"Repaso final. Todo junto",n:"Aquí se mezclan los temas anteriores: ubica cada término en su tema y relaciona casos con el lóbulo implicado.",q:[
+{k:"r",t:"¿A qué tema pertenece cada término?",o:SEC,r:[["Silla turca","Cabeza ósea"],["Tiroides","Región cervical"],["Diafragma","Tórax"],["Páncreas","Abdomen"],["Piso pélvico","Pelvis"],["Hipotálamo","Neuroanatomía"]]},
+{k:"r",t:"Caso: ¿qué lóbulo está implicado?",o:LOB,r:[["Una persona tiene dificultad para producir lenguaje","Frontal"],["Una persona no logra reconocer colores ni interpretar formas","Occipital"],["Una persona percibe mal la temperatura y el dolor","Parietal"],["Una persona tiene problemas para comprender el lenguaje y recordar","Temporal"]]}]}
+];
+const MC=[];
+function mc(q){const c=card(q.t,"Opción múltiple");c.querySelector(".a").remove();
+ sh(q.o.map((t,i)=>({t,c:i===0}))).forEach(o=>{const b=el('<button class="o"></button>');b.textContent=o.t;b.onclick=()=>{c.b.querySelectorAll(".o").forEach(x=>{x.disabled=true;if(x.textContent===q.o[0])x.classList.add("g")});if(!o.c)b.classList.add("b");end(c,q.t,o.c?1:0,o.c?"Correcto. "+q.e:"Incorrecto. Respuesta correcta: "+q.o[0]+". "+q.e,q.o[0])};c.b.appendChild(b)});return c}
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const el=h=>{const d=document.createElement("div");d.innerHTML=h;return d.firstElementChild};
+let N=0,done=0,pts=0,errs=[];const SD=[],ST=[];const SHORT=["Cabeza ósea","Región cervical","Tórax","Abdomen","Pelvis","Neuroanatomía","Lóbulos","Repaso final"],TAG={m:"Opción múltiple",c:"Completar",t:"Respuesta escrita",o:"Ordenar",r:"Clasificar o relacionar"};
+const G=document.getElementById("game");
+function upd(){document.getElementById("pr").textContent=done+" / "+N;document.getElementById("pb").style.width=(done/N*100)+"%";S.forEach((s,i)=>{if(SD[i]===undefined)return;document.getElementById("c"+i).textContent=SD[i]+"/"+ST[i];document.getElementById("sc"+i).textContent=SD[i]+" de "+ST[i]+" resueltas";document.getElementById("n"+i).classList.toggle("dn",SD[i]===ST[i])});if(done===N)fin()}
+function card(t,s){const c=el('<div class="q"><p class="t"></p><p class="s"></p><div class="b"></div><div class="a"></div><div class="fb" style="display:none"></div></div>');c.querySelector(".t").textContent=t;c.querySelector(".s").textContent=s||"";c.b=c.querySelector(".b");c.btn=el('<button class="btn">Comprobar</button>');c.querySelector(".a").appendChild(c.btn);return c}
+function end(c,t,s,msg,det){c.querySelectorAll("select,input,.chip,.o").forEach(x=>x.disabled=true);const ab=c.querySelector(".a");if(ab)ab.remove();const f=c.querySelector(".fb");f.style.display="block";f.className="fb "+(s===1?"g":"b");f.textContent=msg;done++;pts+=s;SD[c.sec]++;if(s<1)errs.push([t,det]);upd()}
+function rows(q){const c=card(q.t,q.s),R=[];if(q.svg)c.b.appendChild(el(q.svg));
+ sh(q.r).forEach(r=>{const d=el('<div class="r"><span></span><select></select></div>');d.firstChild.textContent=r[0];const sel=d.lastChild;sel.appendChild(new Option("Elige…",""));(r[2]||q.o).forEach(o=>sel.appendChild(new Option(o,o)));c.b.appendChild(d);R.push([d,sel,r[1]])});
+ c.btn.onclick=()=>{let h=0,bad=[];R.forEach(([d,s,a])=>{const ok=s.value===a;if(ok)h++;else{bad.push(d.firstChild.textContent+": "+a);const x=el('<em class="cr"></em>');x.textContent="Correcto: "+a;d.appendChild(x)}d.classList.add(ok?"g":"b")});end(c,q.t,h/R.length,h===R.length?"Todo correcto.":h+" de "+R.length+" correctas. Las respuestas correctas aparecen en rojo bajo cada fila fallada.",bad.join(" | "))};
+ return c}
+function cloze(q){const c=card(q.t,q.s),p=el('<div class="cl"></div>'),X=[];
+ q.x.split(/\{(\d)\}/).forEach((t,i)=>{if(i%2===0)p.append(t);else{const s=document.createElement("select");s.appendChild(new Option("…",""));q.o.forEach(o=>s.appendChild(new Option(o,o)));p.append(s);X.push([s,q.a[+t]])}});
+ c.b.appendChild(p);
+ c.btn.onclick=()=>{let h=0;X.forEach(([s,a])=>{const ok=s.value===a;if(ok)h++;s.classList.add(ok?"g":"b")});end(c,q.t,h/X.length,h===X.length?"Todo correcto.":h+" de "+X.length+" correctas. En orden, las respuestas eran: "+q.a.join(", ")+".",q.a.join(", "))};
+ return c}
+function txt(q){const c=card(q.t,q.s),i=el('<input type="text" placeholder="Escribe tu respuesta">');c.b.appendChild(i);
+ c.btn.onclick=()=>{const v=norm(i.value),ok=q.a.some(r=>new RegExp(r).test(v));end(c,q.t,ok?1:0,ok?"Correcto. "+q.m:"Respuesta esperada: "+q.m,q.m)};
+ return c}
+function ord(q){const c=card(q.t,q.s),ch=el('<div class="chips"></div>'),sq=el('<div class="seq"></div>'),n=q.i.length;c.b.append(ch,sq);let pk=[];
+ const draw=()=>{sq.innerHTML="";pk.forEach((t,i)=>{const d=document.createElement("div");d.textContent=(i+1)+". "+t;sq.appendChild(d)});ch.querySelectorAll("button").forEach(b=>b.disabled=pk.includes(b.textContent))};
+ sh(q.i).forEach(t=>{const b=el('<button class="chip"></button>');b.textContent=t;b.onclick=()=>{pk.push(t);draw()};ch.appendChild(b)});
+ const rs=el('<button class="btn s">Reiniciar</button>');rs.onclick=()=>{pk=[];draw()};c.querySelector(".a").appendChild(rs);
+ c.btn.onclick=()=>{if(pk.length<n){const f=c.querySelector(".fb");f.style.display="block";f.className="fb b";f.textContent="Toca todos los elementos antes de comprobar.";return}
+  const h=pk.filter((t,i)=>t===q.i[i]).length;end(c,q.t,h/n,h===n?"Orden correcto.":h+" de "+n+" en su lugar. Orden correcto: "+q.i.join(" → "),q.i.join(" → "))};
+ return c}
+const F={m:mc,r:rows,c:cloze,t:txt,o:ord};
+const NL=document.getElementById("nl");
+S.forEach((s,i)=>{const m=s.h.match(/^(?:Tema (\d)|Repaso final)\.\s*(.*)$/),sec=document.createElement("section");sec.id="t"+i;SD[i]=0;ST[i]=s.q.length;
+ const hd=el('<div class="sh"><span class="nm"></span><div><h2></h2><span class="cnt" id="sc'+i+'"></span></div></div>');
+ hd.querySelector(".nm").textContent=m[1]?"0"+m[1]:"R";hd.querySelector("h2").textContent=m[2];sec.appendChild(hd);
+ const dt=el("<details><summary>Ver resumen del tema</summary><p></p></details>");dt.querySelector("p").textContent=s.n;sec.appendChild(dt);
+ s.q.forEach(q=>{const c=F[q.k](q);c.sec=i;const g=document.createElement("span");g.className="tag";g.textContent=q.s?"Caso":q.t==="Verdadero o falso"?"Verdadero o falso":TAG[q.k];c.insertBefore(g,c.firstChild);sec.appendChild(c);N++});
+ G.appendChild(sec);
+ const li=el('<li id="n'+i+'"><a href="#t'+i+'"><b></b><span></span><em id="c'+i+'"></em></a></li>');li.querySelector("b").textContent=m[1]?m[1]:"R";li.querySelector("span").textContent=SHORT[i];NL.appendChild(li)});
+function fin(){const p=Math.round(pts/N*100),R=document.getElementById("res");R.style.display="block";
+ R.innerHTML='<span class="kick">Resultado final</span><p class="big"></p><p class="sm"></p><div></div>';
+ R.querySelector(".big").textContent=p+"%";R.querySelector(".sm").textContent=(Math.round(pts*10)/10)+" de "+N+" puntos";
+ const L=R.lastChild;
+ if(errs.length){L.innerHTML="<b>Para repasar:</b><ul></ul>";const u=L.querySelector("ul");errs.forEach(e=>{const li=document.createElement("li");li.innerHTML="<b></b><br><span></span>";li.querySelector("b").textContent=e[0];li.querySelector("span").textContent=e[1];u.appendChild(li)})}
+ else L.textContent="Sin errores.";
+ const b=el('<button class="btn">Intentar de nuevo</button>');b.onclick=()=>location.reload();R.appendChild(b);R.scrollIntoView({behavior:"smooth"})}
+upd();
+</script>
+</body>
+</html>
