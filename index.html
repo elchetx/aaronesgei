@@ -7,20 +7,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f2eee3;--pp:#fbf9f3;--ink:#1d2a23;--mu:#66726a;--hero:#1f4d3a;--ht:#f6f1e3;--am:#e2a62b;--ln:#ddd6c4;--bt:#1f4d3a;--btt:#fff;--a1:#f7dcd3;--a2:#fbefd0;--m1:#d8ebe0;--m2:#e7f1d9;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root{--bg:#101712;--pp:#1a2520;--ink:#ece8da;--mu:#9aa79e;--hero:#17382a;--am:#f0b94a;--ln:#2f3c34;--bt:#5fbf8a;--btt:#0f1d16;--a1:#43281f;--a2:#352e1d;--m1:#1b3a2a;--m2:#23361f;color-scheme:dark}}
+:root{--bg:#f2eee3;--pp:#fbf9f3;--ink:#1d2a23;--mu:#66726a;--hero:#1f4d3a;--ht:#f6f1e3;--am:#e2a62b;--ln:#ddd6c4;--bt:#1f4d3a;--btt:#fff;--p1:#e4dcf2;--p2:#f1e6f7;--a1:#f7dcd3;--a2:#fbefd0;--m1:#d8ebe0;--m2:#e7f1d9;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root{--bg:#101712;--pp:#1a2520;--ink:#ece8da;--mu:#9aa79e;--hero:#17382a;--am:#f0b94a;--ln:#2f3c34;--bt:#5fbf8a;--btt:#0f1d16;--p1:#2c2640;--p2:#382b45;--a1:#43281f;--a2:#352e1d;--m1:#1b3a2a;--m2:#23361f;color-scheme:dark}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .hero{background:var(--hero);color:var(--ht);position:relative;overflow:hidden;padding:26px 20px 62px}
 .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;border:2px solid rgba(240,185,74,.22);pointer-events:none}
 .hero::before{width:260px;height:260px;right:-70px;top:-110px}
 .hero::after{width:150px;height:150px;right:80px;top:10px;border-color:rgba(246,241,227,.12)}
-.hi{max-width:960px;margin:0 auto;position:relative}
+.hi{max-width:1040px;margin:0 auto;position:relative}
 .kick{display:block;text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;font-weight:700;color:var(--am)}
 h1{font:700 clamp(1.9rem,6vw,2.6rem)/1.05 Fraunces,Georgia,"Times New Roman",serif;margin:4px 0 6px;letter-spacing:-.02em}
 .hero p{margin:0;max-width:480px;opacity:.9;font-size:.95rem}
-.grid{max-width:860px;margin:-40px auto 0;padding:0 16px 28px;display:grid;grid-template-columns:minmax(0,1fr);gap:20px;position:relative}
-@media(min-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}
+.grid{max-width:1040px;margin:-40px auto 0;padding:0 16px 28px;display:grid;grid-template-columns:minmax(0,1fr);gap:20px;position:relative}
+@media(min-width:620px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .card{display:flex;flex-direction:column;background:var(--pp);border:1px solid var(--ln);border-radius:22px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 6px 24px rgba(20,40,30,.08);transition:transform .2s,box-shadow .2s,border-color .2s}
 .card:hover,.card:focus-visible{transform:translateY(-5px);box-shadow:0 14px 34px rgba(20,40,30,.16);border-color:var(--am);outline:none}
 .art{display:block;width:100%;height:clamp(170px,26vh,230px);object-fit:cover;object-position:50% 40%;transition:transform .4s}
@@ -62,6 +63,27 @@ h1{font:700 clamp(1.9rem,6vw,2.6rem)/1.05 Fraunces,Georgia,"Times New Roman",ser
 <span class="num">02</span>
 <h2>Metodología de la ciencia</h2>
 <p>Cuestionario de Metodología de la ciencia.</p>
+<span class="go">Entrar →</span>
+</div>
+</a>
+
+<a class="card" href="psicologia.html">
+<div class="artw"><svg class="art" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Cerebro con neuronas y globo de diálogo">
+<rect width="400" height="200" fill="var(--p1)"/>
+<circle cx="340" cy="30" r="95" fill="var(--p2)"/><circle cx="40" cy="190" r="75" fill="var(--p2)"/>
+<path d="M200 44C180 28 142 34 134 62C112 66 100 90 112 108C102 126 116 150 140 150C150 168 178 172 192 160L192 50Z" fill="#e7a5b8" stroke="#8a3d5c" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M200 44C220 28 258 34 266 62C288 66 300 90 288 108C298 126 284 150 260 150C250 168 222 172 208 160L208 50Z" fill="#f0b7c6" stroke="#8a3d5c" stroke-width="3.5" stroke-linejoin="round"/>
+<g class="sk" stroke="#8a3d5c" stroke-width="3" opacity=".75"><path d="M140 70C156 74 160 90 150 100"/><path d="M118 108C136 104 150 116 146 130"/><path d="M164 58C170 72 182 76 184 92"/><path d="M168 118C180 114 186 126 180 140"/><path d="M260 70C244 74 240 90 250 100"/><path d="M282 108C264 104 250 116 254 130"/><path d="M236 58C230 72 218 76 216 92"/><path d="M232 118C220 114 214 126 220 140"/></g>
+<path d="M192 172L208 172L204 190L196 190Z" fill="#8a3d5c" opacity=".6"/>
+<g class="sk" stroke="#7b5ab0" stroke-width="2.5"><path d="M300 52L338 38L362 66"/><path d="M338 38L352 18"/><path d="M62 120L96 98L84 74"/><path d="M96 98L118 92"/></g>
+<g fill="#e2a62b" stroke="#fbf9f3" stroke-width="2"><circle cx="300" cy="52" r="7"/><circle cx="338" cy="38" r="8"/><circle cx="362" cy="66" r="6"/><circle cx="352" cy="18" r="5"/><circle cx="62" cy="120" r="7"/><circle cx="96" cy="98" r="8"/><circle cx="84" cy="74" r="6"/></g>
+<path d="M300 140H366Q376 140 376 150V170Q376 180 366 180H340L326 192L328 180H300Q290 180 290 170V150Q290 140 300 140Z" fill="#fbf9f3" stroke="#7b5ab0" stroke-width="3" stroke-linejoin="round"/>
+<g fill="#7b5ab0"><circle cx="312" cy="160" r="4"/><circle cx="333" cy="160" r="4"/><circle cx="354" cy="160" r="4"/></g>
+</svg></div>
+<div class="body">
+<span class="num">03</span>
+<h2>Psicología general</h2>
+<p>Cuestionario de Psicología general.</p>
 <span class="go">Entrar →</span>
 </div>
 </a>

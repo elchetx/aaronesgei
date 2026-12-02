@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Psicología general · Cuestionario</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2eee3;--pp:#fbf9f3;--ink:#1d2a23;--mu:#66726a;--hero:#1f4d3a;--ht:#f6f1e3;--lk:#1f4d3a;--bt:#1f4d3a;--btt:#fff;--am:#e2a62b;--amb:#fbefd0;--ok:#2f7d57;--okb:#dcefe3;--no:#b5452f;--nob:#f8e0d8;--ln:#ddd6c4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101712;--pp:#1a2520;--ink:#ece8da;--mu:#9aa79e;--hero:#17382a;--lk:#8fd6ab;--bt:#5fbf8a;--btt:#0f1d16;--am:#f0b94a;--amb:#352e1d;--ok:#5fbf8a;--okb:#1b3a2a;--no:#ff9a80;--nob:#43281f;--ln:#2f3c34;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.hero{background:var(--hero);color:var(--ht);position:relative;overflow:hidden;padding:46px 20px 64px}
+.hero svg{position:absolute;right:-50px;top:-40px;width:360px;max-width:70%;pointer-events:none}
+.hi{max-width:1040px;margin:0 auto;position:relative}
+.kick{display:block;text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;font-weight:700;color:var(--am)}
+h1{font:700 clamp(2.1rem,7vw,3.6rem)/1.04 Fraunces,Georgia,"Times New Roman",serif;margin:8px 0 14px;letter-spacing:-.02em;max-width:640px}
+.hero p{max-width:540px;margin:0;opacity:.9}
+.wrap{max-width:1040px;margin:-30px auto 0;padding:0 16px 48px;display:grid;grid-template-columns:minmax(0,1fr);gap:18px;position:relative}
+@media(min-width:900px){.wrap{grid-template-columns:230px minmax(0,1fr);gap:34px}}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;align-self:start;background:var(--pp);border:1px solid var(--ln);border-radius:16px;padding:12px;margin-top:8px}
+.ov{display:flex;align-items:center;gap:10px;font-size:.82rem;font-weight:700;margin-bottom:8px}
+.pbw{flex:1;height:7px;background:var(--ln);border-radius:6px;overflow:hidden}
+.pbw i{display:block;height:100%;width:0;background:var(--am);transition:width .3s}
+#nl{list-style:none;margin:0;padding:0;display:flex;gap:6px;overflow-x:auto}
+@media(min-width:900px){#nl{flex-direction:column;overflow:visible}}
+#nl a{display:flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;color:var(--ink);font-size:.88rem;padding:6px 10px;border-radius:10px;border:1px solid transparent}
+#nl a:hover{border-color:var(--ln)}
+#nl b{font:700 .8rem Fraunces,Georgia,serif;color:var(--am);min-width:20px}
+#nl em{margin-left:auto;font-style:normal;font-size:.75rem;color:var(--mu);flex-shrink:0;padding-left:6px}
+#nl li{min-width:0}
+#nl span{min-width:0}
+@media(min-width:900px){#nl a{white-space:normal;align-items:flex-start;line-height:1.3}#nl span{flex:1}#nl b{padding-top:1px}}
+#nl li.dn a{background:var(--okb)}
+section{margin:0 0 38px;scroll-margin-top:96px}
+.sh{display:flex;gap:14px;align-items:flex-end;margin:8px 0 10px}
+.nm{font:700 3.4rem/.8 Fraunces,Georgia,serif;color:transparent;-webkit-text-stroke:1.5px var(--am)}
+.sh h2{margin:0;font:700 1.3rem/1.2 Fraunces,Georgia,serif}
+.cnt{font-size:.78rem;color:var(--mu)}
+details{margin:8px 0 12px}
+summary{cursor:pointer;font-weight:700;font-size:.9rem;color:var(--lk)}
+details p{margin:8px 0 0;padding:12px 14px;background:var(--amb);border-left:4px solid var(--am);border-radius:4px 14px 14px 4px;font-size:.93rem}
+.q{background:var(--pp);border:1px solid var(--ln);border-radius:18px;padding:16px 16px 14px;margin:12px 0;box-shadow:0 2px 0 var(--ln)}
+.tag{display:inline-block;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--lk);background:var(--okb);padding:2px 9px;border-radius:20px;margin-bottom:8px}
+.t{margin:0 0 4px;font-weight:700;font-size:1.02rem}
+.s{margin:0 0 10px;color:var(--mu);font-size:.93rem}
+.s:empty{display:none}
+.r{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;padding:9px 12px;margin:6px 0;background:var(--bg);border-radius:12px;border:1.5px solid transparent}
+.r span{flex:1 1 55%}
+.r.g,.cl select.g{border-color:var(--ok);background:var(--okb)}
+.r.b,.cl select.b{border-color:var(--no);background:var(--nob)}
+.cr{flex-basis:100%;font-size:.86rem;color:var(--no);font-style:normal;font-weight:500}
+select,input[type=text]{font:inherit;color:var(--ink);background:var(--pp);border:1.5px solid var(--ln);border-radius:20px;padding:6px 12px;max-width:100%}
+input[type=text]{width:100%;border-radius:12px;padding:10px 14px}
+.cl{line-height:2.5}
+.cl select{margin:0 3px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{border:1.5px solid var(--ln);background:var(--bg);color:var(--ink);border-radius:20px;padding:6px 13px;font:inherit;font-size:.9rem;cursor:pointer}
+.chip:disabled{opacity:.3;cursor:default}
+.seq{min-height:44px;border:2px dashed var(--ln);border-radius:12px;padding:8px 14px;margin:10px 0}
+.o{display:block;width:100%;text-align:left;background:var(--bg);color:var(--ink);border:1.5px solid transparent;border-radius:12px;padding:10px 14px;margin:7px 0;font:inherit;cursor:pointer}
+.o:hover:not(:disabled){border-color:var(--am)}
+.o:disabled{cursor:default}
+.o.g{background:var(--okb);border-color:var(--ok)}
+.o.b{background:var(--nob);border-color:var(--no)}
+.btn{background:var(--bt);color:var(--btt);border:0;border-radius:24px;padding:9px 20px;font:inherit;font-weight:700;cursor:pointer;margin:10px 8px 0 0}
+.btn.s{background:transparent;color:var(--lk);border:1.5px solid var(--ln)}
+.fb{margin-top:10px;padding:10px 12px;border-radius:12px;font-size:.92rem}
+.fb.g{background:var(--okb)}.fb.b{background:var(--nob)}
+#res{display:none;background:var(--hero);color:var(--ht);border-radius:22px;padding:26px;margin:10px 0 20px}
+#res .big{font:700 4.2rem/1 Fraunces,Georgia,serif;margin:6px 0 0;color:var(--am)}
+#res .sm{margin:0 0 14px;opacity:.9}
+#res li{margin:9px 0}
+#res .btn{background:var(--am);color:#1d1a10}
+</style>
+</head>
+<body>
+<header class="hero">
+<svg viewBox="0 0 360 300" fill="none" aria-hidden="true"><circle cx="230" cy="130" r="120" stroke="#e2a62b" stroke-width="1.5" opacity=".55"/><circle cx="230" cy="130" r="84" stroke="#e2a62b" stroke-width="1.5" opacity=".4"/><circle cx="230" cy="130" r="48" fill="#2f7d57" opacity=".7"/><path d="M40 250 C120 170 170 270 260 200 S340 220 360 180" stroke="#f6f1e3" stroke-width="1.5" opacity=".5"/><circle cx="110" cy="205" r="7" fill="#e2a62b"/><circle cx="262" cy="200" r="5" fill="#f6f1e3" opacity=".8"/></svg>
+<div class="hi"><a href="index.html" style="display:inline-block;margin-bottom:10px;color:var(--am);text-decoration:none;font-weight:700;font-size:.85rem">← Todos los cuestionarios</a><h1>Psicología general</h1></div>
+</header>
+<div class="wrap">
+<nav><div class="ov"><span id="pr"></span><div class="pbw"><i id="pb"></i></div></div><ul id="nl"></ul></nav>
+<main><div id="game"></div><div id="res"></div></main>
+</div>
+<script>
+const VF=["Verdadero","Falso"];
+const NIV=["Intrapersonal","Interpersonal","Grupal"],EXP=["Situacionismo","Disposicionismo","Enfoque actual"],AO=["Actor","Observador"],IE=["Atribución interna","Atribución externa"],RNG=["Rol","Norma","Guion"],CMP=["Afectivo","Conductual","Cognitivo"],DIS=["Cambiar conducta","Racionalizar","Agregar cognición"],YAL=["Fuente","Mensaje","Audiencia"],RUT=["Ruta central","Ruta periférica"],INF=["Conformidad","Cumplimiento","Obediencia","Pensamiento grupal","Facilitación social","Holgazaneo social"],SES=["Error fundamental de atribución","Sesgo actor–observador","Sesgo de autoservicio","Hipótesis del mundo justo"];
+const S=[
+{h:"Tema 1. ¿Qué estudia la psicología social?",n:"Estudia cómo los pensamientos, sentimientos y comportamientos de las personas son influidos por situaciones sociales y por la presencia real o imaginada de otras personas. Niveles: intrapersonal (emociones, actitudes y cognición social), interpersonal (ayuda, agresión, prejuicio y atracción) y grupal (normas, roles, decisiones e influencia). Idea clave: el comportamiento cambia cuando cambia el contexto social.",q:[
+{k:"r",t:"Clasifica cada asunto según su nivel de análisis",s:"Intrapersonal: lo que ocurre dentro de la persona. Interpersonal: lo que ocurre entre personas. Grupal: lo que ocurre dentro de un grupo.",o:NIV,r:[["Emociones, actitudes y cognición social","Intrapersonal"],["Ayuda, agresión, prejuicio y atracción","Interpersonal"],["Normas, roles, decisiones e influencia","Grupal"],["Prejuicio","Interpersonal"]]},
+{k:"c",t:"Completa la definición",o:["comportamientos","real","ocasional","creencias"],x:"La psicología social estudia cómo los pensamientos, sentimientos y {0} de las personas son influidos por situaciones sociales y por la presencia {1} o imaginada de otras personas.",a:["comportamientos","real"]},
+{k:"r",t:"Verdadero o falso",o:VF,r:[["La persona siempre actúa dentro de una situación social.","Verdadero"],["La presencia imaginada de otras personas no influye en la conducta.","Falso"]]},
+{k:"m",t:"Para la psicología social, el comportamiento de una persona cambia cuando cambia…",o:["el contexto social","la edad de la persona","el horario","el nivel de estudios"],e:"El comportamiento cambia cuando cambia el contexto social."}]},
+{h:"Tema 2. Persona × situación",n:"Tres maneras de explicar por qué actuamos como actuamos. Situacionismo: el entorno inmediato, las normas y las presiones del contexto orientan la conducta. Disposicionismo: rasgos, temperamento y otras características internas explican la conducta. Enfoque actual: la conducta surge de la interacción dinámica entre la persona y la situación.",q:[
+{k:"r",t:"¿Qué explicación corresponde a cada descripción?",o:EXP,r:[["El entorno inmediato, las normas y las presiones del contexto orientan la conducta","Situacionismo"],["Rasgos, temperamento y otras características internas explican la conducta","Disposicionismo"],["La conducta surge de la interacción dinámica entre la persona y la situación","Enfoque actual"]]},
+{k:"m",t:"Alguien explica que un compañero grita en clase únicamente por su temperamento. ¿Qué explicación está usando?",o:["Disposicionismo","Situacionismo","Enfoque actual","Guion social"],e:"Atribuye la conducta a características internas: es disposicionismo."},
+{k:"t",t:"Completa con una palabra: el enfoque actual explica la conducta como la interacción dinámica entre la persona y la ______.",a:["situacion"],m:"Persona y situación."},
+{k:"m",t:"¿Cuál afirmación describe mejor el enfoque actual para explicar la conducta?",o:["Una parte depende de la persona, otra de las condiciones en que actúa, y ambas interactúan","Todo depende de los rasgos de la persona","Todo depende del entorno inmediato","La conducta no puede explicarse"],e:"El enfoque actual combina persona y situación en una interacción dinámica."}]},
+{h:"Tema 3. Error fundamental de atribución y estudio Quizmaster",n:"Error fundamental de atribución: tendencia a explicar el comportamiento ajeno por rasgos internos, aun cuando existen causas situacionales relevantes. Ejemplo: observamos que Greg grita al llegar a casa, inferimos que es hostil y omitimos que quizá perdió el trabajo. Estudio Quizmaster (Ross, Amabile y Steinmetz, 1977): estudiantes asignados al azar como interrogadores o concursantes; los interrogadores escribían las preguntas y tenían ventaja, pero concursantes y observadores los calificaron como más inteligentes.",q:[
+{k:"o",t:"Greg grita al llegar a casa. Ordena el proceso del error fundamental de atribución",i:["Observamos: Greg grita al llegar a casa","Inferimos: “es una persona hostil”","Omitimos: quizá perdió el trabajo o vivió una crisis"]},
+{k:"c",t:"Completa la definición",o:["internos","situacionales","culturales","estables"],x:"El error fundamental de atribución es la tendencia a explicar el comportamiento ajeno por rasgos {0}, aun cuando existen causas {1} relevantes.",a:["internos","situacionales"]},
+{k:"r",t:"Estudio Quizmaster: verdadero o falso",s:"Estudio de Ross, Amabile y Steinmetz (1977) con un juego de preguntas y respuestas.",o:VF,r:[["Los estudiantes fueron asignados al azar como interrogadores o concursantes.","Verdadero"],["Los interrogadores tenían una ventaja porque escribían las preguntas.","Verdadero"],["Concursantes y observadores calificaron como más inteligentes a los concursantes.","Falso"],["El estudio muestra cómo la situación puede volverse invisible.","Verdadero"]]},
+{k:"m",t:"¿Quiénes realizaron el estudio Quizmaster (1977)?",o:["Ross, Amabile y Steinmetz","Nisbett y colaboradores","Aronson y Mills","Festinger"],e:"Ross, Amabile y Steinmetz."}]},
+{h:"Tema 4. La cultura cambia el foco de la explicación",n:"Son tendencias promedio, no reglas para cada individuo. Orientación individualista: autonomía y logro personal, mayor peso a rasgos internos, pensamiento más analítico. Orientación colectivista: relaciones e identidad grupal, mayor peso al contexto, pensamiento más holístico.",q:[
+{k:"r",t:"¿Orientación individualista o colectivista?",o:["Individualista","Colectivista"],r:[["Autonomía y logro personal","Individualista"],["Mayor peso a rasgos internos","Individualista"],["Pensamiento más analítico","Individualista"],["Relaciones e identidad grupal","Colectivista"],["Mayor peso al contexto","Colectivista"],["Pensamiento más holístico","Colectivista"]]},
+{k:"r",t:"Verdadero o falso",o:VF,r:[["Las diferencias culturales son tendencias promedio, no reglas para cada individuo.","Verdadero"],["La cultura no influye en qué información parece relevante al explicar una conducta.","Falso"]]},
+{k:"m",t:"¿Qué orientación suele dar más peso al contexto al explicar una conducta?",o:["Colectivista","Individualista","Ninguna","Las dos por igual"],e:"La colectivista da mayor peso al contexto."}]},
+{h:"Tema 5. Sesgo actor–observador y estudio sobre las novias",n:"Explicamos de modo distinto nuestra conducta y la de los demás. Actor (mi conducta): tengo más información sobre el contexto, mis intenciones y mis restricciones; tiendo a atribuirla a la situación. Observador (la conducta ajena): dispongo de menos contexto y la persona es lo más visible; tiendo a atribuirla a rasgos internos. Estudio de Nisbett y colaboradores (1973): al explicar por qué les gustaba su propia novia (actor) predominaron razones situacionales o relacionales junto con cualidades de la pareja; al explicar la novia de un amigo (observador) las explicaciones situacionales y disposicionales fueron más semejantes.",q:[
+{k:"r",t:"¿Actor u observador?",o:AO,r:[["Tiene más información sobre el contexto, las intenciones y las restricciones","Actor"],["Dispone de menos contexto y la persona es el elemento más visible","Observador"],["Tiende a atribuir la conducta a la situación","Actor"],["Tiende a atribuir la conducta a rasgos internos","Observador"]]},
+{k:"m",t:"En el estudio sobre las novias, al explicar por qué les gustaba su propia novia, los participantes dieron…",o:["Sobre todo razones situacionales o relacionales, junto con cualidades de la pareja","Solo razones disposicionales","Ninguna razón","Razones situacionales y disposicionales en proporciones iguales"],e:"Como actores, predominaron las razones situacionales o relacionales."},
+{k:"m",t:"Al explicar por qué a un amigo le gustaba su novia, las explicaciones fueron…",o:["Situacionales y disposicionales en proporciones más semejantes","Solo situacionales","Solo relacionales","Inexistentes"],e:"Como observadores, las proporciones fueron más semejantes."},
+{k:"t",t:"Escribe el nombre del sesgo que explica por qué atribuimos distinto nuestra conducta y la de los demás.",a:["actor"],m:"Sesgo actor–observador."}]},
+{h:"Tema 6. Sesgo de autoservicio e hipótesis del mundo justo",n:"Autoservicio: protegemos una imagen favorable de nosotros mismos. Éxito, atribución interna (capacidad, esfuerzo, decisiones personales). Fracaso, atribución externa (dificultad, azar, reglas o decisiones ajenas). Función: preservar la autoestima; riesgo: limitar el aprendizaje de los errores. Mundo justo: las personas obtienen lo que merecen y el mundo es predecible; por necesidad de control se simplifica la explicación, se atribuye la mala fortuna a defectos personales y se ignoran desempleo, recesión, desigualdad o falta de oportunidades.",q:[
+{k:"r",t:"¿Atribución interna o externa?",o:IE,r:[["“Ganamos porque somos mejores y trabajamos duro”","Atribución interna"],["“Perdimos por circunstancias que no podíamos controlar”","Atribución externa"],["Dificultad, azar, reglas o decisiones ajenas","Atribución externa"],["Capacidad, esfuerzo y decisiones personales","Atribución interna"]]},
+{k:"m",t:"¿Cuál es la función psicológica del sesgo de autoservicio?",o:["Preservar la autoestima","Aprender de los errores","Conocer mejor a los demás","Reducir el esfuerzo"],e:"Preserva la autoestima, con el riesgo de limitar el aprendizaje de los errores."},
+{k:"o",t:"Ordena cómo opera la hipótesis del mundo justo, de la causa a la consecuencia",i:["Se necesita creer que el mundo es ordenado para reducir la incertidumbre","Se explica la mala fortuna con defectos personales","Se ignoran el desempleo, la recesión y la desigualdad"]},
+{k:"r",t:"Mundo justo: verdadero o falso",o:VF,r:[["Se cree que las personas obtienen los resultados que merecen.","Verdadero"],["Se tiende a atribuir la mala fortuna a defectos personales.","Verdadero"],["Esta creencia ayuda a tomar en cuenta el desempleo y la desigualdad.","Falso"]]}]},
+{h:"Tema 7. Roles, normas y guiones sociales (y el caso Stanford)",n:"Roles: patrones de comportamiento esperados en un entorno específico (estudiante, hija, madre, empleada, amiga). Normas: expectativas del grupo sobre lo apropiado y aceptable; orientan cómo hablar, vestir, colaborar y responder. Guiones: conocimiento sobre la secuencia de eventos esperados en un escenario; varían entre culturas. Roles y normas orientan, pero no eliminan la elección ni la responsabilidad personal. Caso Stanford: voluntarios universitarios fueron asignados al azar como guardias o presos en una prisión simulada; las conductas se volvieron cada vez más extremas y se detuvo al sexto día. Muestra cómo los roles definen expectativas, las normas pueden reforzar autoridad, sumisión y represalias, y los guiones dan acciones concretas. Lectura crítica: la implicación del investigador y el control limitado reducen su fuerza causal; no demuestra que cualquier persona actuará igual en cualquier situación.",q:[
+{k:"r",t:"¿Rol, norma o guion?",o:RNG,r:[["Patrones de comportamiento esperados en un entorno específico","Rol"],["Expectativas del grupo sobre lo apropiado y aceptable","Norma"],["Secuencia de eventos esperados en un escenario","Guion"],["Ser estudiante, hija, madre, empleada y amiga","Rol"],["Orientan cómo hablar, vestir, colaborar y responder en cada contexto","Norma"],["Tomar mesa, ordenar, comer, pagar","Guion"]]},
+{k:"r",t:"Verdadero o falso",o:VF,r:[["Los roles y las normas eliminan la elección y la responsabilidad personal.","Falso"],["Los guiones pueden variar entre culturas.","Verdadero"]]},
+{k:"r",t:"En el experimento de la prisión de Stanford (voluntarios asignados al azar como guardias o presos), ¿qué aportó cada elemento?",o:RNG,r:[["Define expectativas sobre quién manda y quién obedece","Rol"],["Puede reforzar autoridad, sumisión y represalias si el grupo la acepta","Norma"],["Da acciones concretas para “actuar como guardia” o “actuar como preso”","Guion"]]},
+{k:"r",t:"Experimento de la prisión de Stanford: verdadero o falso",o:VF,r:[["Una situación intensa puede amplificar los comportamientos asociados a un rol.","Verdadero"],["El estudio demuestra que cualquier persona actuará igual en cualquier situación.","Falso"],["La implicación del investigador y el control limitado reducen la fuerza causal del estudio.","Verdadero"]]}]},
+{h:"Tema 8. Actitudes, disonancia cognitiva y justificación del esfuerzo",n:"Actitud: evaluación favorable o desfavorable de una persona, idea u objeto. Componentes: afectivo (sentimientos), conductual (acciones) y cognitivo (creencias y conocimientos). Disonancia cognitiva (Festinger): el conflicto entre creencias, actitudes, conductas y una autopercepción positiva produce incomodidad y motiva reducir la inconsistencia: cambiar la conducta, racionalizar o agregar cognición. Justificación del esfuerzo: alto esfuerzo, disonancia y reevaluación; Aronson y Mills (1959) vieron que una iniciación difícil aumenta la valoración del grupo.",q:[
+{k:"r",t:"¿Qué componente de la actitud es?",s:"Ejemplo: actitud hacia reciclar.",o:CMP,r:[["“Me hace sentir bien reciclar”","Afectivo"],["Reciclar siempre que sea posible","Conductual"],["“Reciclar protege el ambiente”","Cognitivo"]]},
+{k:"c",t:"Completa el texto",o:["favorable","cognitivo","afectivo","social"],x:"Una actitud es una evaluación {0} o desfavorable de una persona, idea u objeto. Sus componentes son afectivo, conductual y {1}.",a:["favorable","cognitivo"]},
+{k:"r",t:"Con “fumar daña la salud” y “sigo fumando”, ¿cómo se reduce la disonancia?",o:DIS,r:[["Dejar de fumar","Cambiar conducta"],["Minimizar el riesgo","Racionalizar"],["Alegar otro beneficio","Agregar cognición"]]},
+{k:"t",t:"Escribe el apellido del psicólogo asociado con la disonancia cognitiva.",a:["festinger"],m:"Festinger."},
+{k:"o",t:"Ordena cómo funciona la justificación del esfuerzo",i:["Se invierte mucho tiempo, incomodidad o exigencia para entrar","Surge la duda: ¿valió la pena?","El grupo se percibe como más valioso"]},
+{k:"m",t:"Aronson y Mills (1959) encontraron que quienes pasaron por una iniciación difícil…",o:["Evaluaron más favorablemente el grupo de discusión","Evaluaron peor el grupo","Abandonaron el grupo","No cambiaron su opinión"],e:"Valoraron más el grupo que quienes tuvieron una iniciación fácil o ninguna."}]},
+{h:"Tema 9. Persuasión: enfoque de Yale y modelo de probabilidad de elaboración",n:"Enfoque de Yale: ¿quién comunica? Fuente (credibilidad, experiencia, confianza y atractivo percibido). ¿Qué comunica? Mensaje (calidad del argumento, orden, sutileza, formato y momento). ¿A quién? Audiencia (atención, conocimiento, motivación, autoestima). Ruta central: procesamiento cuidadoso, con datos, evidencia y argumentos fuertes; más esfuerzo cognitivo; cambio más resistente y duradero. Ruta periférica: procesamiento por señales como emoción, celebridad, atractivo o familiaridad; menos esfuerzo; cambio más dependiente del contexto.",q:[
+{k:"r",t:"Enfoque de Yale: fuente, mensaje o audiencia",o:YAL,r:[["Credibilidad, experiencia, confianza y atractivo percibido","Fuente"],["Calidad del argumento, orden, sutileza, formato y momento","Mensaje"],["Atención, conocimiento, motivación y autoestima del público","Audiencia"]]},
+{k:"r",t:"¿Ruta central o periférica?",o:RUT,r:[["Procesamiento cuidadoso","Ruta central"],["Procesamiento por señales","Ruta periférica"],["Datos, evidencia y argumentos fuertes","Ruta central"],["Emoción, celebridad, atractivo o familiaridad","Ruta periférica"],["Cambio más resistente y duradero","Ruta central"],["Cambio más dependiente del contexto","Ruta periférica"]]},
+{k:"m",t:"Un anuncio usa a una celebridad y emociones en lugar de datos. ¿Qué ruta está usando?",o:["Ruta periférica","Ruta central","Ruta cognitiva","Ninguna"],e:"Las señales como celebridad y emoción corresponden a la ruta periférica."},
+{k:"m",t:"¿De qué depende la ruta que se usa para procesar un mensaje?",o:["De la motivación y la capacidad del público para elaborarlo","Solo de la fuente","Del horario","De la cultura únicamente"],e:"Depende de la motivación y capacidad del público."}]},
+{h:"Tema 10. Seis formas de influencia social",n:"Conformidad: cambiar para coincidir con el grupo, incluso sin acuerdo interno. Cumplimiento: aceptar una solicitud; puede comenzar con un favor pequeño. Obediencia: cambiar para complacer a una autoridad o evitar consecuencias. Pensamiento grupal: ajustar opiniones al consenso percibido y reducir la crítica. Facilitación social: mejorar el rendimiento en tareas dominadas ante una audiencia. Holgazaneo social: reducir el esfuerzo cuando la contribución individual no se distingue.",q:[
+{k:"r",t:"¿Qué forma de influencia describe cada frase?",o:INF,r:[["Cambiar para coincidir con el grupo, incluso sin acuerdo interno","Conformidad"],["Aceptar una solicitud; puede comenzar con un favor pequeño","Cumplimiento"],["Cambiar para complacer a una autoridad o evitar consecuencias","Obediencia"],["Ajustar opiniones al consenso percibido y reducir la crítica","Pensamiento grupal"],["Mejorar el rendimiento en tareas dominadas ante una audiencia","Facilitación social"],["Reducir el esfuerzo cuando la contribución individual no se distingue","Holgazaneo social"]]},
+{k:"t",t:"Escribe la forma de influencia en la que se reduce el esfuerzo si la contribución individual no se distingue.",a:["holgazan"],m:"Holgazaneo social."},
+{k:"m",t:"¿Cuál de estas formas de influencia mejora el rendimiento ante una audiencia?",o:["Facilitación social","Holgazaneo social","Pensamiento grupal","Obediencia"],e:"La facilitación social mejora el rendimiento en tareas dominadas ante una audiencia."}]},
+{h:"Repaso final. Casos que mezclan los temas",n:"Aplica lo visto: identifica el sesgo o la forma de influencia en cada situación. Conclusión central: la conducta surge de la interacción entre características personales y condiciones situacionales.",q:[
+{k:"r",t:"¿Qué sesgo aparece en cada caso?",o:SES,r:[["Un compañero llega tarde y piensas que es irresponsable, sin considerar que pudo haber un problema en el camino","Error fundamental de atribución"],["Apruebas y dices que fue por tu esfuerzo; si reprobaras, dirías que el examen fue demasiado difícil","Sesgo de autoservicio"],["Crees que una persona sin empleo debe tener defectos personales porque cada quien obtiene lo que merece","Hipótesis del mundo justo"],["Explicas tu error por la presión del momento, pero el de tu amigo por su falta de capacidad","Sesgo actor–observador"]]},
+{k:"r",t:"¿Qué forma de influencia social aparece en cada caso?",o:INF,r:[["Un grupo evita criticar la idea del líder para mantener el consenso","Pensamiento grupal"],["Un ciclista rinde mejor frente al público en una ruta que domina","Facilitación social"],["En un trabajo en equipo alguien casi no aporta porque nadie nota su contribución","Holgazaneo social"],["Aceptas un favor grande después de haber aceptado uno pequeño","Cumplimiento"]]},
+{k:"m",t:"La conducta surge de…",o:["La interacción entre características personales y condiciones situacionales","Solo los rasgos de personalidad","Solo la situación","El azar"],e:"Es la idea central: persona y situación interactúan."}]}
+];
+function mc(q){const c=card(q.t,"Opción múltiple");c.querySelector(".a").remove();
+ sh(q.o.map((t,i)=>({t,c:i===0}))).forEach(o=>{const b=el('<button class="o"></button>');b.textContent=o.t;b.onclick=()=>{c.b.querySelectorAll(".o").forEach(x=>{x.disabled=true;if(x.textContent===q.o[0])x.classList.add("g")});if(!o.c)b.classList.add("b");end(c,q.t,o.c?1:0,o.c?"Correcto. "+q.e:"Incorrecto. Respuesta correcta: "+q.o[0]+". "+q.e,q.o[0])};c.b.appendChild(b)});return c}
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const el=h=>{const d=document.createElement("div");d.innerHTML=h;return d.firstElementChild};
+let N=0,done=0,pts=0,errs=[];const SD=[],ST=[];const SHORT=["Qué estudia","Persona y situación","Error de atribución","Cultura","Actor–observador","Autoservicio y mundo justo","Roles, normas y Stanford","Actitudes y disonancia","Persuasión","Influencia social","Repaso final"],TAG={m:"Opción múltiple",c:"Completar",t:"Respuesta escrita",o:"Ordenar",r:"Clasificar o relacionar"};
+const G=document.getElementById("game");
+function upd(){document.getElementById("pr").textContent=done+" / "+N;document.getElementById("pb").style.width=(done/N*100)+"%";S.forEach((s,i)=>{if(SD[i]===undefined)return;document.getElementById("c"+i).textContent=SD[i]+"/"+ST[i];document.getElementById("sc"+i).textContent=SD[i]+" de "+ST[i]+" resueltas";document.getElementById("n"+i).classList.toggle("dn",SD[i]===ST[i])});if(done===N)fin()}
+function card(t,s){const c=el('<div class="q"><p class="t"></p><p class="s"></p><div class="b"></div><div class="a"></div><div class="fb" style="display:none"></div></div>');c.querySelector(".t").textContent=t;c.querySelector(".s").textContent=s||"";c.b=c.querySelector(".b");c.btn=el('<button class="btn">Comprobar</button>');c.querySelector(".a").appendChild(c.btn);return c}
+function end(c,t,s,msg,det){c.querySelectorAll("select,input,.chip,.o").forEach(x=>x.disabled=true);const ab=c.querySelector(".a");if(ab)ab.remove();const f=c.querySelector(".fb");f.style.display="block";f.className="fb "+(s===1?"g":"b");f.textContent=msg;done++;pts+=s;c.score=s;SD[c.sec]++;if(s<1){errs.push([t,det,c]);const rb=el('<button class="btn s">Reiniciar esta pregunta</button>');rb.onclick=()=>retry(c);c.appendChild(rb)}upd()}
+function rows(q){const c=card(q.t,q.s),R=[];if(q.svg)c.b.appendChild(el(q.svg));
+ sh(q.r).forEach(r=>{const d=el('<div class="r"><span></span><select></select></div>');d.firstChild.textContent=r[0];const sel=d.lastChild;sel.appendChild(new Option("Elige…",""));(r[2]||q.o).forEach(o=>sel.appendChild(new Option(o,o)));c.b.appendChild(d);R.push([d,sel,r[1]])});
+ c.btn.onclick=()=>{let h=0,bad=[];R.forEach(([d,s,a])=>{const ok=s.value===a;if(ok)h++;else{bad.push(d.firstChild.textContent+": "+a);const x=el('<em class="cr"></em>');x.textContent="Correcto: "+a;d.appendChild(x)}d.classList.add(ok?"g":"b")});end(c,q.t,h/R.length,h===R.length?"Todo correcto.":h+" de "+R.length+" correctas. Las respuestas correctas aparecen en rojo bajo cada fila fallada.",bad.join(" | "))};
+ return c}
+function cloze(q){const c=card(q.t,q.s),p=el('<div class="cl"></div>'),X=[];
+ q.x.split(/\{(\d)\}/).forEach((t,i)=>{if(i%2===0)p.append(t);else{const s=document.createElement("select");s.appendChild(new Option("…",""));q.o.forEach(o=>s.appendChild(new Option(o,o)));p.append(s);X.push([s,q.a[+t]])}});
+ c.b.appendChild(p);
+ c.btn.onclick=()=>{let h=0;X.forEach(([s,a])=>{const ok=s.value===a;if(ok)h++;s.classList.add(ok?"g":"b")});end(c,q.t,h/X.length,h===X.length?"Todo correcto.":h+" de "+X.length+" correctas. En orden, las respuestas eran: "+q.a.join(", ")+".",q.a.join(", "))};
+ return c}
+function txt(q){const c=card(q.t,q.s),i=el('<input type="text" placeholder="Escribe tu respuesta">');c.b.appendChild(i);
+ c.btn.onclick=()=>{const v=norm(i.value),ok=q.a.some(r=>new RegExp(r).test(v));end(c,q.t,ok?1:0,ok?"Correcto. "+q.m:"Respuesta esperada: "+q.m,q.m)};
+ return c}
+function ord(q){const c=card(q.t,q.s),ch=el('<div class="chips"></div>'),sq=el('<div class="seq"></div>'),n=q.i.length;c.b.append(ch,sq);let pk=[];
+ const draw=()=>{sq.innerHTML="";pk.forEach((t,i)=>{const d=document.createElement("div");d.textContent=(i+1)+". "+t;sq.appendChild(d)});ch.querySelectorAll("button").forEach(b=>b.disabled=pk.includes(b.textContent))};
+ sh(q.i).forEach(t=>{const b=el('<button class="chip"></button>');b.textContent=t;b.onclick=()=>{pk.push(t);draw()};ch.appendChild(b)});
+ const rs=el('<button class="btn s">Reiniciar</button>');rs.onclick=()=>{pk=[];draw()};c.querySelector(".a").appendChild(rs);
+ c.btn.onclick=()=>{
+  const h=pk.filter((t,i)=>t===q.i[i]).length;end(c,q.t,h/n,h===n?"Orden correcto.":h+" de "+n+" en su lugar. Orden correcto: "+q.i.join(" → "),q.i.join(" → "))};
+ return c}
+const F={m:mc,r:rows,c:cloze,t:txt,o:ord};
+function build(q,i){const c=F[q.k](q);c.sec=i;c.q=q;const g=document.createElement("span");g.className="tag";g.textContent=q.s?"Caso":q.t==="Verdadero o falso"?"Verdadero o falso":TAG[q.k];c.insertBefore(g,c.firstChild);return c}
+function retry(c){done--;pts-=c.score;SD[c.sec]--;const k=errs.findIndex(e=>e[2]===c);if(k>-1)errs.splice(k,1);document.getElementById("res").style.display="none";const n=build(c.q,c.sec);c.replaceWith(n);upd();n.scrollIntoView({block:"center"})}
+const NL=document.getElementById("nl");
+S.forEach((s,i)=>{const m=s.h.match(/^(?:Tema (\d+)|Repaso final)\.\s*(.*)$/),sec=document.createElement("section");sec.id="t"+i;SD[i]=0;ST[i]=s.q.length;
+ const hd=el('<div class="sh"><span class="nm"></span><div><h2></h2><span class="cnt" id="sc'+i+'"></span></div></div>');
+ hd.querySelector(".nm").textContent=m[1]?m[1].padStart(2,"0"):"R";hd.querySelector("h2").textContent=m[2];sec.appendChild(hd);
+ const dt=el("<details><summary>Ver resumen del tema</summary><p></p></details>");dt.querySelector("p").textContent=s.n;sec.appendChild(dt);
+ s.q.forEach(q=>{sec.appendChild(build(q,i));N++});
+ G.appendChild(sec);
+ const li=el('<li id="n'+i+'"><a href="#t'+i+'"><b></b><span></span><em id="c'+i+'"></em></a></li>');li.querySelector("b").textContent=m[1]?m[1]:"R";li.querySelector("span").textContent=SHORT[i];NL.appendChild(li)});
+function fin(){const p=Math.round(pts/N*100),R=document.getElementById("res");R.style.display="block";
+ R.innerHTML='<span class="kick">Resultado final</span><p class="big"></p><p class="sm"></p><div></div>';
+ R.querySelector(".big").textContent=p+"%";R.querySelector(".sm").textContent=(Math.round(pts*10)/10)+" de "+N+" puntos";
+ const L=R.lastChild;
+ if(errs.length){L.innerHTML="<b>Para repasar:</b><ul></ul>";const u=L.querySelector("ul");errs.forEach(e=>{const li=document.createElement("li");li.innerHTML="<b></b><br><span></span>";li.querySelector("b").textContent=e[0];li.querySelector("span").textContent=e[1];u.appendChild(li)})}
+ else L.textContent="Sin errores.";
+ const b=el('<button class="btn">Intentar de nuevo</button>');b.onclick=()=>location.reload();R.appendChild(b);R.scrollIntoView({behavior:"smooth"})}
+upd();
+</script>
+</body>
+</html>
