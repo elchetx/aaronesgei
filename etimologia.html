@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Etimología · Cuestionario</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2eee3;--pp:#fbf9f3;--ink:#1d2a23;--mu:#66726a;--hero:#1f4d3a;--ht:#f6f1e3;--lk:#1f4d3a;--bt:#1f4d3a;--btt:#fff;--am:#e2a62b;--amb:#fbefd0;--ok:#2f7d57;--okb:#dcefe3;--no:#b5452f;--nob:#f8e0d8;--ln:#ddd6c4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101712;--pp:#1a2520;--ink:#ece8da;--mu:#9aa79e;--hero:#17382a;--lk:#8fd6ab;--bt:#5fbf8a;--btt:#0f1d16;--am:#f0b94a;--amb:#352e1d;--ok:#5fbf8a;--okb:#1b3a2a;--no:#ff9a80;--nob:#43281f;--ln:#2f3c34;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.hero{background:var(--hero);color:var(--ht);position:relative;overflow:hidden;padding:46px 20px 64px}
+.hero svg{position:absolute;right:-50px;top:-40px;width:360px;max-width:70%;pointer-events:none}
+.hi{max-width:1040px;margin:0 auto;position:relative}
+.kick{display:block;text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;font-weight:700;color:var(--am)}
+h1{font:700 clamp(2.1rem,7vw,3.6rem)/1.04 Fraunces,Georgia,"Times New Roman",serif;margin:8px 0 14px;letter-spacing:-.02em;max-width:640px}
+.hero p{max-width:540px;margin:0;opacity:.9}
+.wrap{max-width:1040px;margin:-30px auto 0;padding:0 16px 48px;display:grid;grid-template-columns:minmax(0,1fr);gap:18px;position:relative}
+@media(min-width:900px){.wrap{grid-template-columns:230px minmax(0,1fr);gap:34px}}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;align-self:start;background:var(--pp);border:1px solid var(--ln);border-radius:16px;padding:12px;margin-top:8px}
+.ov{display:flex;align-items:center;gap:10px;font-size:.82rem;font-weight:700;margin-bottom:8px}
+.pbw{flex:1;height:7px;background:var(--ln);border-radius:6px;overflow:hidden}
+.pbw i{display:block;height:100%;width:0;background:var(--am);transition:width .3s}
+#nl{list-style:none;margin:0;padding:0;display:flex;gap:6px;overflow-x:auto}
+@media(min-width:900px){#nl{flex-direction:column;overflow:visible}}
+#nl a{display:flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;color:var(--ink);font-size:.88rem;padding:6px 10px;border-radius:10px;border:1px solid transparent}
+#nl a:hover{border-color:var(--ln)}
+#nl b{font:700 .8rem Fraunces,Georgia,serif;color:var(--am);min-width:20px}
+#nl em{margin-left:auto;font-style:normal;font-size:.75rem;color:var(--mu);flex-shrink:0;padding-left:6px}
+#nl li{min-width:0}
+#nl span{min-width:0}
+@media(min-width:900px){#nl a{white-space:normal;align-items:flex-start;line-height:1.3}#nl span{flex:1}#nl b{padding-top:1px}}
+#nl li.dn a{background:var(--okb)}
+section{margin:0 0 38px;scroll-margin-top:96px}
+.sh{display:flex;gap:14px;align-items:flex-end;margin:8px 0 10px}
+.nm{font:700 3.4rem/.8 Fraunces,Georgia,serif;color:transparent;-webkit-text-stroke:1.5px var(--am)}
+.sh h2{margin:0;font:700 1.3rem/1.2 Fraunces,Georgia,serif}
+.cnt{font-size:.78rem;color:var(--mu)}
+details{margin:8px 0 12px}
+summary{cursor:pointer;font-weight:700;font-size:.9rem;color:var(--lk)}
+details p{margin:8px 0 0;padding:12px 14px;background:var(--amb);border-left:4px solid var(--am);border-radius:4px 14px 14px 4px;font-size:.93rem}
+.q{background:var(--pp);border:1px solid var(--ln);border-radius:18px;padding:16px 16px 14px;margin:12px 0;box-shadow:0 2px 0 var(--ln)}
+.tag{display:inline-block;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--lk);background:var(--okb);padding:2px 9px;border-radius:20px;margin-bottom:8px}
+.t{margin:0 0 4px;font-weight:700;font-size:1.02rem}
+.s{margin:0 0 10px;color:var(--mu);font-size:.93rem}
+.s:empty{display:none}
+.r{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;padding:9px 12px;margin:6px 0;background:var(--bg);border-radius:12px;border:1.5px solid transparent}
+.r span{flex:1 1 55%}
+.r.g,.cl select.g{border-color:var(--ok);background:var(--okb)}
+.r.b,.cl select.b{border-color:var(--no);background:var(--nob)}
+.cr{flex-basis:100%;font-size:.86rem;color:var(--no);font-style:normal;font-weight:500}
+select,input[type=text]{font:inherit;color:var(--ink);background:var(--pp);border:1.5px solid var(--ln);border-radius:20px;padding:6px 12px;max-width:100%}
+input[type=text]{width:100%;border-radius:12px;padding:10px 14px}
+.cl{line-height:2.5}
+.cl select{margin:0 3px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{border:1.5px solid var(--ln);background:var(--bg);color:var(--ink);border-radius:20px;padding:6px 13px;font:inherit;font-size:.9rem;cursor:pointer}
+.chip:disabled{opacity:.3;cursor:default}
+.seq{min-height:44px;border:2px dashed var(--ln);border-radius:12px;padding:8px 14px;margin:10px 0}
+.o{display:block;width:100%;text-align:left;background:var(--bg);color:var(--ink);border:1.5px solid transparent;border-radius:12px;padding:10px 14px;margin:7px 0;font:inherit;cursor:pointer}
+.o:hover:not(:disabled){border-color:var(--am)}
+.o:disabled{cursor:default}
+.o.g{background:var(--okb);border-color:var(--ok)}
+.o.b{background:var(--nob);border-color:var(--no)}
+.btn{background:var(--bt);color:var(--btt);border:0;border-radius:24px;padding:9px 20px;font:inherit;font-weight:700;cursor:pointer;margin:10px 8px 0 0}
+.btn.s{background:transparent;color:var(--lk);border:1.5px solid var(--ln)}
+.fb{margin-top:10px;padding:10px 12px;border-radius:12px;font-size:.92rem}
+.fb.g{background:var(--okb)}.fb.b{background:var(--nob)}
+#res{display:none;background:var(--hero);color:var(--ht);border-radius:22px;padding:26px;margin:10px 0 20px}
+#res .big{font:700 4.2rem/1 Fraunces,Georgia,serif;margin:6px 0 0;color:var(--am)}
+#res .sm{margin:0 0 14px;opacity:.9}
+#res li{margin:9px 0}
+#res .btn{background:var(--am);color:#1d1a10}
+</style>
+</head>
+<body>
+<header class="hero">
+<svg viewBox="0 0 360 300" fill="none" aria-hidden="true"><circle cx="230" cy="130" r="120" stroke="#e2a62b" stroke-width="1.5" opacity=".55"/><circle cx="230" cy="130" r="84" stroke="#e2a62b" stroke-width="1.5" opacity=".4"/><circle cx="230" cy="130" r="48" fill="#2f7d57" opacity=".7"/><path d="M40 250 C120 170 170 270 260 200 S340 220 360 180" stroke="#f6f1e3" stroke-width="1.5" opacity=".5"/><circle cx="110" cy="205" r="7" fill="#e2a62b"/><circle cx="262" cy="200" r="5" fill="#f6f1e3" opacity=".8"/></svg>
+<div class="hi"><a href="index.html" style="display:inline-block;margin-bottom:10px;color:var(--am);text-decoration:none;font-weight:700;font-size:.85rem">← Todos los cuestionarios</a><h1>Etimología</h1></div>
+</header>
+<div class="wrap">
+<nav><div class="ov"><span id="pr"></span><div class="pbw"><i id="pb"></i></div></div><ul id="nl"></ul></nav>
+<main><div id="game"></div><div id="res"></div></main>
+</div>
+<script>
+const VF=["Verdadero","Falso"],SN=["Sí","No"];
+const S=[
+{h:"Tema 1. ¿Qué es la etimología?",n:"La palabra viene del griego: étymon significa “verdadero” o “auténtico” y -logía significa “estudio” o “tratado”; es decir, el estudio del significado auténtico de las palabras. En su definición moderna, es la ciencia que estudia el origen, la estructura y las transformaciones de las palabras a lo largo del tiempo, rastreando su evolución fonológica, morfológica y semántica a través de distintas lenguas y épocas.",q:[
+{k:"c",t:"Completa el origen de la palabra",o:["verdadero","estudio","origen","palabra"],x:"En griego, étymon significa {0} o auténtico, y -logía significa {1} o tratado.",a:["verdadero","estudio"]},
+{k:"r",t:"Verdadero o falso",o:VF,r:[["La etimología estudia el origen, la estructura y las transformaciones de las palabras a lo largo del tiempo.","Verdadero"],["La etimología solo estudia los cambios de significado, no los de sonido ni de forma.","Falso"],["La etimología rastrea la evolución fonológica, morfológica y semántica de las palabras en distintas lenguas y épocas.","Verdadero"]]},
+{k:"m",t:"Por su origen griego, la etimología es el estudio…",o:["del significado auténtico de las palabras","de los sonidos de una lengua","de la escritura antigua","de los diccionarios"],e:"Étymon (verdadero) + logía (estudio): el estudio del significado auténtico de las palabras."},
+{k:"t",t:"Escribe qué significa la raíz griega étymon.",a:["verdader","autentic"],m:"Verdadero o auténtico."}]},
+{h:"Tema 2. Etimología de diccionario y de origen; etimologías populares",n:"Definición etimológica: acerca el significado a su raíz histórica, suele ser más amplia que el uso actual, abre interpretaciones y revela capas de sentido perdidas. Definición de diccionario: describe los significados y usos presentes de una palabra; refleja el estado vivo del idioma, no necesariamente su historia. La pregunta central es cómo y por qué cambia el significado con el tiempo; la tensión entre ambas definiciones es el motor de la disciplina. Las etimologías populares son explicaciones inventadas o incorrectas que la gente crea intuitivamente: no son científicamente válidas, pero su impacto es real. La raíz étymos distingue dos relatos: el popular (intuitivo) y el científico (verificable).",q:[
+{k:"r",t:"¿Definición etimológica o definición de diccionario?",o:["Definición etimológica","Definición de diccionario"],r:[["Acerca el significado a su raíz histórica y suele ser más amplia que el uso actual","Definición etimológica"],["Describe los significados y usos presentes de una palabra","Definición de diccionario"],["Refleja el estado vivo del idioma, no necesariamente su historia","Definición de diccionario"],["Abre interpretaciones y revela capas de sentido perdidas","Definición etimológica"]]},
+{k:"m",t:"¿Qué pregunta central mueve a la etimología como disciplina?",o:["¿Cómo y por qué cambia el significado con el tiempo?","¿Cuántas palabras tiene un idioma?","¿Quién inventó la escritura?","¿Qué palabras son más largas?"],e:"La tensión entre el sentido de origen y el uso actual lleva a preguntar cómo y por qué cambia el significado."},
+{k:"r",t:"Etimologías populares: verdadero o falso",o:VF,r:[["Son explicaciones inventadas o incorrectas que la gente crea intuitivamente para dar sentido a una palabra.","Verdadero"],["Como no son científicamente válidas, no tienen ningún efecto real sobre el lenguaje.","Falso"],["Pueden provocar cambios en la escritura y la pronunciación.","Verdadero"],["Revelan cómo opera la mente ante lo desconocido.","Verdadero"]]},
+{k:"r",t:"¿Relato popular o relato científico?",o:["Relato popular","Relato científico"],r:[["Intuitivo","Relato popular"],["Verificable","Relato científico"]]}]},
+{h:"Tema 3. Filosofía del significado: de lengua inmutable a lengua cambiante",n:"Un debate de fondo: ¿el sentido es algo intrínseco a la forma de la palabra o una convención arbitraria que cambia con el uso y el tiempo? Eje antiguo: el significado es inmanente a la palabra (esencialismo lingüístico). Eje moderno: la relación entre signo y significado es convencional y arbitraria, lo que permite el cambio lingüístico. Esa tensión define cómo interpretamos el origen de las palabras y cuánta autoridad le damos. El giro conceptual tiene tres momentos: lengua perfecta (origen puro e inmutable; las demás serían “degeneraciones”), cambio natural (el significado evoluciona con el uso; buscar el origen no fija el sentido) y tensión fecunda (interpretar la raíz como guía, no como dogma irrefutable).",q:[
+{k:"r",t:"¿Eje antiguo o eje moderno?",o:["Eje antiguo","Eje moderno"],r:[["El significado es inmanente a la palabra (esencialismo lingüístico)","Eje antiguo"],["La relación entre signo y significado es convencional y arbitraria","Eje moderno"],["Admite la posibilidad de cambio lingüístico","Eje moderno"]]},
+{k:"o",t:"Ordena el giro conceptual de “lengua inmutable” a “lengua cambiante”",i:["Se cree en una lengua perfecta, de origen puro e inmutable","Se acepta que el significado evoluciona con el uso","Se interpreta la raíz como guía y no como dogma irrefutable"]},
+{k:"m",t:"En la visión de la “lengua perfecta”, las demás lenguas serían…",o:["Degeneraciones de ese origen puro","Evoluciones mejoradas","Lenguas idénticas","Variantes sin importancia histórica"],e:"Se pensaba en un origen puro e inmutable y las demás lenguas serían “degeneraciones”."},
+{k:"m",t:"Si el significado evoluciona con el uso, buscar el origen de una palabra…",o:["No fija el sentido actual de la palabra","Siempre revela su significado correcto","Es inútil","Elimina los cambios posteriores"],e:"El origen ayuda a interpretar, pero no fija el sentido."}]},
+{h:"Tema 4. Lingüística histórica y método etimológico",n:"Cómo se prueba el origen: la fonología diacrónica estudia los cambios de sonido a través del tiempo; la morfología histórica analiza la transformación de prefijos, sufijos y raíces, reconstruyendo la estructura interna de las palabras; las disciplinas auxiliares (historia, escritura, dialectología y geografía lingüística) aportan contexto para construir hipótesis verificables. La tradición antigua buscaba motivaciones por la cercanía de formas y el “juego de letras”, con interpretaciones poderosas pero también fantasías sin sustento; la lingüística comparativa e histórica aportó leyes fonéticas regulares, comparación sistemática entre lenguas emparentadas y criterios de evidencia. Método: identificar el étimo (forma ancestral, punto de partida), proponer hipótesis y verificar cambios fonéticos, morfológicos y semánticos. La etimología no decide si un significado es “verdadero o falso”, sino que reconstruye el camino histórico de forma y sentido.",q:[
+{k:"r",t:"¿Qué rama de la lingüística histórica es?",o:["Fonología diacrónica","Morfología histórica","Disciplinas auxiliares"],r:[["Estudia los cambios de sonido a través del tiempo","Fonología diacrónica"],["Analiza la transformación de prefijos, sufijos y raíces","Morfología histórica"],["Historia, escritura, dialectología y geografía lingüística que aportan contexto","Disciplinas auxiliares"],["Reconstruye la estructura interna de las palabras","Morfología histórica"]]},
+{k:"r",t:"¿Etimología antigua o lingüística comparativa e histórica?",o:["Etimología antigua","Lingüística comparativa e histórica"],r:[["Buscaba motivaciones por la cercanía de formas y el “juego de letras”","Etimología antigua"],["Usa leyes fonéticas regulares","Lingüística comparativa e histórica"],["Compara sistemáticamente lenguas emparentadas","Lingüística comparativa e histórica"],["Produjo interpretaciones poderosas, pero también fantasías sin sustento","Etimología antigua"]]},
+{k:"o",t:"Ordena los pasos de la etimología como “historia con método”",i:["Identificar el étimo","Proponer una hipótesis sobre el origen","Verificar los cambios"]},
+{k:"c",t:"Completa el texto",o:["ancestral","morfológicos","actual","culturales"],x:"El étimo es la forma {0} que funciona como punto de partida. La etimología científica valida sus hipótesis contrastando cambios fonéticos, {1} y semánticos.",a:["ancestral","morfológicos"]},
+{k:"m",t:"¿Qué valida la etimología?",o:["Reconstruye el camino histórico de forma y sentido de una palabra","Decide si un significado es verdadero o falso","Elige la mejor definición de diccionario","Fija el único uso correcto de una palabra"],e:"No se trata de declarar un significado verdadero o falso, sino de reconstruir el origen y la razón de existencia de la palabra."}]},
+{h:"Tema 5. Psicología y etimología",n:"El significado depende del uso, pero nuestra mente busca una explicación cerrada y satisfactoria; la intuición tiende a cerrar la explicación con una etimología popular y la motivación lingüística se siente como evidencia aunque no lo sea científicamente. Motivación lingüística: la conexión entre la forma de una palabra y su significado, la “razón” que sentimos detrás del signo. Proyección cultural: en la toponimia y otros ámbitos, la motivación trasciende la lengua y se convierte en identidad colectiva. Ejemplo: gas, acuñada por Jan Baptist van Helmont e inspirada en el griego chaos; incluso las palabras inventadas tienen un recorrido motivado históricamente. Psicología aplicada: efecto motivacional (una palabra con razón diacrónica se siente más explicable, memorable y convincente), aprendizaje efectivo (conectar el origen con el uso real mejora la retención) y aplicación clínica (el origen puede reforzar una lectura dialógica del vínculo médico-paciente sin sustituir la evidencia clínica).",q:[
+{k:"r",t:"Verdadero o falso",o:VF,r:[["El significado de una palabra depende del uso.","Verdadero"],["La mente busca una explicación cerrada y satisfactoria.","Verdadero"],["La motivación lingüística se siente como evidencia y por eso siempre es evidencia científica.","Falso"]]},
+{k:"r",t:"¿Motivación lingüística o proyección cultural?",o:["Motivación lingüística","Proyección cultural"],r:[["La conexión entre la forma de una palabra y su significado","Motivación lingüística"],["La “razón” que sentimos detrás del signo","Motivación lingüística"],["En la toponimia y otros ámbitos trasciende la lengua y se convierte en identidad colectiva","Proyección cultural"]]},
+{k:"m",t:"La palabra gas fue acuñada por Jan Baptist van Helmont, inspirada en el griego chaos. ¿Qué ilustra este caso?",o:["Que incluso las palabras inventadas tienen un recorrido motivado históricamente","Que las palabras nuevas no tienen origen","Que el griego no influye en el español","Que la etimología popular siempre es correcta"],e:"Aun una palabra inventada tiene un recorrido motivado históricamente."},
+{k:"r",t:"¿Qué aplicación de la psicología es?",o:["Efecto motivacional","Aprendizaje efectivo","Aplicación clínica"],r:[["Una palabra con razón diacrónica se siente más explicable, memorable y convincente","Efecto motivacional"],["Conectar el origen con el uso real mejora la retención frente al aprendizaje mecánico","Aprendizaje efectivo"],["El origen puede reforzar la lectura dialógica del vínculo médico-paciente sin sustituir la evidencia clínica","Aplicación clínica"]]},
+{k:"m",t:"¿Qué es la “trampa cognitiva” al explicar una palabra?",o:["La intuición tiende a cerrar la explicación con una etimología popular","Creer que las palabras no cambian","Memorizar demasiadas raíces","Confundir un prefijo con un sufijo"],e:"La mente busca una explicación cerrada y la motivación lingüística se siente como evidencia aunque no lo sea."}]},
+{h:"Tema 6. Filosofía práctica del origen",n:"La raíz como apoyo: etimologizar es buscar la “verdad de lo dicho”; la raíz auténtica orienta la interpretación, pero no es garantía absoluta de significado. Límites filosóficos: el lenguaje es medio, no fin; el sentido de origen puede curvarse por contexto, poder persuasivo y uso actual; la etimología ilumina, pero también puede engañar. Riesgo del dogma: tratar una pista histórica como certeza presente es una falacia; la etimología es guía interpretativa, no sentencia. Usos productivos: ampliar vocabulario, mejorar ortografía y fijar definiciones trazando rutas de forma y significado. Usos peligrosos: convertir una procedencia en sentencia universal (“si viene de X, siempre significa Y”). Ante cualquier etimología conviene preguntar: ¿qué cambió en forma y sentido?, ¿qué evidencia lo sostiene?, ¿qué efecto tiene en cómo pensamos hoy? Usa el origen como guía, nunca como destino.",q:[
+{k:"r",t:"¿Qué idea describe cada frase?",o:["La raíz como apoyo","Límites filosóficos","El riesgo del dogma"],r:[["Orienta la interpretación, pero no es garantía absoluta de significado","La raíz como apoyo"],["El lenguaje es medio, no fin; el sentido de origen puede curvarse por contexto, poder persuasivo y uso actual","Límites filosóficos"],["Tratar una pista histórica como certeza presente es una falacia","El riesgo del dogma"]]},
+{k:"r",t:"¿Uso productivo o uso peligroso de la etimología?",o:["Uso productivo","Uso peligroso"],r:[["Ampliar el vocabulario","Uso productivo"],["Mejorar la ortografía","Uso productivo"],["Fijar definiciones trazando rutas de forma y significado","Uso productivo"],["Convertir una procedencia en sentencia universal: “si viene de X, siempre significa Y”","Uso peligroso"]]},
+{k:"m",t:"Ante cualquier etimología, ¿cuál de estas preguntas conviene hacerse?",o:["¿Qué evidencia lo sostiene?","¿Cuál es la palabra más antigua?","¿Quién la dijo primero?","¿Cuántas letras tiene?"],e:"Conviene preguntar qué cambió en forma y sentido, qué evidencia lo sostiene y qué efecto tiene hoy."},
+{k:"t",t:"Completa la frase: usa el origen como guía, nunca como ______.",a:["destino"],m:"Destino."}]},
+{h:"Tema 7. Los cambios de las palabras: tres clases y cambios fonéticos",n:"Los cambios de las palabras son de tres clases que actúan de manera interrelacionada. Fonéticos (del griego φονή, sonido): cambios en los sonidos, vocálicos o consonánticos; unos surgen, otros desaparecen o se transforman; obedecen a leyes fonéticas universales o especiales. Morfológicos: cambios en la forma y estructura, generalmente provocados por un cambio fonético previo. Semánticos: cambios de significado; una misma palabra puede adquirir múltiples sentidos. Ejemplos fonéticos: capio → caipo → quiero; primariu → primairu → primero; álteru → áuteru → óteru → otro. La f- inicial latina pasó primero a una h- aspirada y luego a una h muda: filius → hijo, facere → hacer, formica → hormiga.",q:[
+{k:"r",t:"¿Qué clase de cambio es?",o:["Fonético","Morfológico","Semántico"],r:[["Cambios en los sonidos, vocálicos o consonánticos","Fonético"],["Cambios en la forma y estructura de las palabras, generalmente provocados por un cambio fonético previo","Morfológico"],["Cambios de significado: una misma palabra adquiere múltiples sentidos con el tiempo","Semántico"]]},
+{k:"o",t:"Ordena la evolución de la palabra latina álteru hasta el español",i:["álteru","áuteru","óteru","otro"]},
+{k:"r",t:"¿En qué palabra española se convirtió cada voz latina?",o:["hijo","hacer","hormiga","otro"],r:[["Filius","hijo"],["Facere","hacer"],["Formica","hormiga"]]},
+{k:"r",t:"Cambios fonéticos: verdadero o falso",o:VF,r:[["Los cambios fonéticos obedecen a leyes de carácter universal o especial.","Verdadero"],["En los cambios fonéticos, los sonidos nunca desaparecen.","Falso"],["La f- inicial latina pasó primero a una h aspirada y luego a una h muda.","Verdadero"]]},
+{k:"m",t:"¿Cuál es la evolución correcta de la voz latina capio hasta el español?",o:["capio → caipo → quiero","capio → cabio → quiero","capio → copio → quiero","capio → quiero → caipo"],e:"Capio → caipo → quiero."}]},
+{h:"Tema 8. Cambios morfológicos: metaplasmos",n:"Los cambios morfológicos (del griego μορφή, forma) son alteraciones en la estructura de las palabras, llamadas figuras de dicción o metaplasmos. Pueden ocurrir por aumento, supresión, fusión o trasposición de letras. Por aumento (prótesis): añadir un sonido al inicio; al español le costaba pronunciar la s- seguida de otra consonante al principio, así que añadió una e-: schola → escuela, spiritus → espíritu, stellae → estrellas. Por supresión (apócope): perder un sonido al final, lo que ocurrió masivamente al perderse las terminaciones de los casos latinos: sole(m) → sol, pane(m) → pan, grande → gran. Cambio de flexión (género): arbor, femenino en latín, pasó a ser masculino en español: el árbol.",q:[
+{k:"c",t:"Completa el texto",o:["metaplasmos","trasposición","polisemia","prótesis"],x:"Las alteraciones en la estructura de las palabras se llaman figuras de dicción o {0}. Pueden ocurrir por aumento, supresión, fusión o {1} de letras.",a:["metaplasmos","trasposición"]},
+{k:"r",t:"¿Qué metaplasmo es?",s:"Prótesis: se añade un sonido al inicio. Apócope: se pierde un sonido al final. Cambio de género: la palabra se adapta al masculino o femenino del español.",o:["Prótesis","Apócope","Cambio de género"],r:[["Schola → escuela","Prótesis"],["Spiritus → espíritu","Prótesis"],["Pane(m) → pan","Apócope"],["Grande → gran","Apócope"],["Arbor (femenino en latín) → el árbol (masculino en español)","Cambio de género"]]},
+{k:"m",t:"¿Por qué el español añadió una e- al inicio de palabras como schola?",o:["Le costaba pronunciar la s- seguida de otra consonante al principio","Porque el latín ya tenía esa e","Para distinguir el masculino del femenino","Para acortar la palabra"],e:"Al español le costaba pronunciar s- seguida de consonante, así que añadió una e-."},
+{k:"m",t:"¿Qué provocó que las palabras perdieran masivamente su sonido final (apócope)?",o:["La pérdida de las terminaciones de los casos latinos","El cambio de género","La invención de la escritura","La influencia del griego"],e:"Ocurrió al perderse las terminaciones de los casos latinos."}]},
+{h:"Tema 9. Cambios semánticos y polisemia",n:"Los cambios semánticos (del griego σημαίνω, significar) son cambios de significado; la polisemia es la multiplicidad de sentidos que tiene una misma palabra. Ejemplos: átomo (lo indivisible) y doctor (de docēre, enseñar). Causas: transformaciones de los hechos o cosas, variaciones de los conceptos, influjo de los sentimientos humanos y analogía e influencias psicológicas y sociales. Especialización: una palabra general reduce su significado a algo muy específico. Ampliación: una palabra que nombraba algo muy específico se vuelve general (arribar: de “llegar al puerto” a cualquier llegada; caballero: de guerrero que montaba un caballo a hombre distinguido). Metáfora: asociación por semejanza (ratón: del animal al dispositivo informático; cresta: de la cabeza de un gallo a la cima de una ola o montaña).",q:[
+{k:"r",t:"Verdadero o falso",o:VF,r:[["La polisemia es la multiplicidad de sentidos que una misma palabra tiene.","Verdadero"],["Átomo significa, etimológicamente, lo indivisible.","Verdadero"],["Doctor viene de docēre, que significa aprender.","Falso"]]},
+{k:"r",t:"¿Es una causa del cambio semántico?",o:SN,r:[["Transformaciones de los hechos o cosas","Sí"],["Variaciones de los conceptos","Sí"],["Influjo de los sentimientos humanos","Sí"],["Analogía e influencias psicológicas y sociales","Sí"],["La pérdida de las terminaciones de los casos latinos","No"]]},
+{k:"r",t:"¿Ampliación o metáfora?",s:"Ampliación: una palabra que nombraba algo muy específico se vuelve general. Metáfora: el nuevo sentido surge por semejanza.",o:["Ampliación","Metáfora"],r:[["Arribar: de “llegar a la orilla o al puerto” a cualquier llegada","Ampliación"],["Caballero: de guerrero que montaba un caballo a cualquier hombre distinguido","Ampliación"],["Ratón: del animal al dispositivo informático por la semejanza de forma y movimiento","Metáfora"],["Cresta: de la cabeza de un gallo a la cima de una ola o de una montaña","Metáfora"]]},
+{k:"t",t:"Una palabra pasa a significar otra cosa por semejanza, como ratón (animal → dispositivo informático). Escribe el nombre de este tipo de cambio.",a:["metafor"],m:"Metáfora."}]},
+{h:"Tema 10. Raíz, familia de palabras y morfemas",n:"La raíz es el elemento irreducible que encierra el sentido fundamental del vocablo. La familia de palabras es el conjunto de palabras que proceden de la misma raíz (raíz lig: ligar, ligadura, obligación, religión, religioso…). Los elementos morfológicos de las palabras son dos: la raíz y los morfemas. Los morfemas o afijos son partículas que se agregan a la raíz y, según su posición, son prefijos (se anteponen: re en recorrer), infijos (se intercalan entre la raíz y los sufijos: ete en corretear) y sufijos (se posponen: er en correr). Un seudoprefijo es una palabra completa que actúa como prefijo (anemo en anemómetro) y una seudodesinencia es la que va al final como desinencia (logía en biología).",q:[
+{k:"c",t:"Completa el texto",o:["irreducible","raíz","prefijo","morfema"],x:"La raíz es el elemento {0} que encierra el sentido fundamental de una palabra. La familia de palabras es el conjunto de palabras que proceden de la misma {1}.",a:["irreducible","raíz"]},
+{k:"m",t:"¿Cuál de estas palabras pertenece a la familia de la raíz lig?",o:["Religión","Recorrer","Corretear","Estrella"],e:"Ligar, ligadura, obligación y religión comparten la raíz lig."},
+{k:"r",t:"¿Prefijo, infijo o sufijo?",o:["Prefijo","Infijo","Sufijo"],r:[["re- en recorrer","Prefijo"],["-ete- en corretear","Infijo"],["-er en correr","Sufijo"],["Se intercala entre la raíz y los sufijos","Infijo"],["Se antepone a la raíz","Prefijo"],["Se pospone a la raíz","Sufijo"]]},
+{k:"r",t:"Verdadero o falso",o:VF,r:[["Los elementos morfológicos de las palabras son la raíz y los morfemas.","Verdadero"],["Un seudoprefijo es una palabra completa que actúa como prefijo, como anemo en anemómetro.","Verdadero"],["Logía en biología es un ejemplo de seudodesinencia.","Verdadero"]]}]},
+{h:"Tema 11. Desinencia, tema, terminación y radical",n:"Describen las partes variables de las palabras en la flexión nominal y verbal. Ejemplo con la palabra latina stellarum. Desinencia: letra(s) que indican caso y número (nominal) o número y persona (verbal); en stellarum, rum es genitivo plural. Tema: la palabra sin desinencia (stella). Terminación: parte variable de la flexión (arum). Radical: lo que queda al suprimir la terminación (stell).",q:[
+{k:"r",t:"En la palabra latina stellarum, ¿qué parte es cada fragmento?",o:["Desinencia","Tema","Terminación","Radical"],r:[["rum","Desinencia"],["stella","Tema"],["arum","Terminación"],["stell","Radical"]]},
+{k:"r",t:"¿Desinencia, tema, terminación o radical?",o:["Desinencia","Tema","Terminación","Radical"],r:[["Letras que indican caso y número (nominal) o número y persona (verbal)","Desinencia"],["La palabra sin desinencia","Tema"],["La parte variable de la flexión","Terminación"],["Lo que queda al suprimir la terminación","Radical"]]},
+{k:"m",t:"En la palabra latina stellarum, ¿qué indica la desinencia rum?",o:["Genitivo plural","Nominativo singular","Acusativo singular","Persona y número verbal"],e:"Rum indica genitivo plural."}]},
+{h:"Tema 12. Formación y clasificación de palabras",n:"En una lengua surgen palabras nuevas por dos procedimientos: tomándolas de otra lengua (por ejemplo, del griego πάθη al latín spatha y al español espada) o sacándolas de los recursos propios de la lengua. Derivación: adición de sufijos a la raíz o radical (mexicano, librería). Composición: reunión de dos o más palabras en una sola (sobresalir, girasol). Parasíntesis: forma derivados y compuestos a la vez (picapedrero, endulzar). Los parasintéticos no deben confundirse con los derivados de compuestos: antepechado deriva de antepecho; desalmado sí es parasintético. Clasificación: simples (una sola raíz), primitivas (simples que salen directamente de la raíz), derivadas (proceden de otra palabra de la misma lengua: meseta, librería), compuestas (elementos de dos o más vocablos: primogénito, reponer) y parasintéticas (prefijo y sufijo sin derivarse de un compuesto previo: empanada).",q:[
+{k:"r",t:"¿Derivación, composición o parasíntesis?",s:"Derivación: se agregan sufijos a la raíz. Composición: se reúnen dos o más palabras en una sola. Parasíntesis: se forma un derivado y un compuesto a la vez.",o:["Derivación","Composición","Parasíntesis"],r:[["Mexicano","Derivación"],["Girasol","Composición"],["Endulzar (en + dulce + ar)","Parasíntesis"],["Sobresalir","Composición"],["Picapedrero (picar + piedra + ero)","Parasíntesis"],["Librería","Derivación"]]},
+{k:"r",t:"Clasifica cada palabra",s:"Derivada: procede de otra palabra de la misma lengua. Compuesta: formada con elementos de dos o más vocablos. Parasintética: consta de un prefijo y un sufijo, sin derivarse de un compuesto previo.",o:["Derivada","Compuesta","Parasintética"],r:[["Meseta","Derivada"],["Primogénito","Compuesta"],["Empanada","Parasintética"],["Reponer","Compuesta"]]},
+{k:"r",t:"Verdadero o falso",o:VF,r:[["Una lengua forma palabras nuevas tomándolas de otra lengua o con sus propios recursos.","Verdadero"],["Antepechado es un derivado de antepecho y no una palabra parasintética.","Verdadero"],["Desalmado es una palabra parasintética.","Verdadero"]]},
+{k:"t",t:"Endulzar es una palabra parasintética: prefijo en- + raíz dulz- + sufijo ______.",a:["^\\s*-?ar\\s*$"],m:"-ar."}]},
+{h:"Repaso final. Casos que mezclan los temas",n:"Aplica lo visto: identifica qué clase de cambio ocurrió en cada palabra y cómo se debe usar el origen de una palabra.",q:[
+{k:"r",t:"¿Qué clase de cambio ocurrió?",s:"Fonético: cambia un sonido. Morfológico: cambia la forma por aumento o supresión de letras. Semántico: cambia el significado.",o:["Fonético","Morfológico","Semántico"],r:[["Filius → hijo (la f- inicial se vuelve h)","Fonético"],["Schola → escuela (se añade una e- al inicio)","Morfológico"],["Ratón: del animal al dispositivo informático","Semántico"],["Sole(m) → sol (se pierde el sonido final)","Morfológico"],["Arribar: de llegar al puerto a cualquier llegada","Semántico"],["Álteru → otro","Fonético"]]},
+{k:"m",t:"Alguien afirma: “como esta palabra viene de X, siempre debe significar Y”. ¿Qué error comete?",o:["Trata una pista histórica como certeza presente","Confunde un prefijo con un sufijo","Usa una palabra primitiva","Olvida el género de la palabra"],e:"Es el riesgo del dogma: el lenguaje cambia y el origen es una guía, no una sentencia."},
+{k:"m",t:"¿Cuál es la mejor forma de usar el origen de una palabra?",o:["Como guía para interpretar, nunca como destino","Como definición definitiva","Como regla para corregir a los demás","Como sustituto del uso actual"],e:"El origen orienta, pero el sentido actual depende del uso."}]}
+];
+function mc(q){const c=card(q.t,"Opción múltiple");c.querySelector(".a").remove();
+ sh(q.o.map((t,i)=>({t,c:i===0}))).forEach(o=>{const b=el('<button class="o"></button>');b.textContent=o.t;b.onclick=()=>{c.b.querySelectorAll(".o").forEach(x=>{x.disabled=true;if(x.textContent===q.o[0])x.classList.add("g")});if(!o.c)b.classList.add("b");end(c,q.t,o.c?1:0,o.c?"Correcto. "+q.e:"Incorrecto. Respuesta correcta: "+q.o[0]+". "+q.e,q.o[0])};c.b.appendChild(b)});return c}
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const el=h=>{const d=document.createElement("div");d.innerHTML=h;return d.firstElementChild};
+let N=0,done=0,pts=0,errs=[];const SD=[],ST=[];const SHORT=["Qué es la etimología","Diccionario y origen","Filosofía del significado","Lingüística histórica","Psicología","Filosofía práctica","Tres clases y fonéticos","Metaplasmos","Cambios semánticos","Raíz y morfemas","Desinencia y radical","Formación de palabras","Repaso final"],TAG={m:"Opción múltiple",c:"Completar",t:"Respuesta escrita",o:"Ordenar",r:"Clasificar o relacionar"};
+const G=document.getElementById("game");
+function upd(){document.getElementById("pr").textContent=done+" / "+N;document.getElementById("pb").style.width=(done/N*100)+"%";S.forEach((s,i)=>{if(SD[i]===undefined)return;document.getElementById("c"+i).textContent=SD[i]+"/"+ST[i];document.getElementById("sc"+i).textContent=SD[i]+" de "+ST[i]+" resueltas";document.getElementById("n"+i).classList.toggle("dn",SD[i]===ST[i])});if(done===N)fin()}
+function card(t,s){const c=el('<div class="q"><p class="t"></p><p class="s"></p><div class="b"></div><div class="a"></div><div class="fb" style="display:none"></div></div>');c.querySelector(".t").textContent=t;c.querySelector(".s").textContent=s||"";c.b=c.querySelector(".b");c.btn=el('<button class="btn">Comprobar</button>');c.querySelector(".a").appendChild(c.btn);return c}
+function end(c,t,s,msg,det){c.querySelectorAll("select,input,.chip,.o").forEach(x=>x.disabled=true);const ab=c.querySelector(".a");if(ab)ab.remove();const f=c.querySelector(".fb");f.style.display="block";f.className="fb "+(s===1?"g":"b");f.textContent=msg;done++;pts+=s;c.score=s;SD[c.sec]++;if(s<1){errs.push([t,det,c]);const rb=el('<button class="btn s">Reiniciar esta pregunta</button>');rb.onclick=()=>retry(c);c.appendChild(rb)}upd()}
+function rows(q){const c=card(q.t,q.s),R=[];if(q.svg)c.b.appendChild(el(q.svg));
+ sh(q.r).forEach(r=>{const d=el('<div class="r"><span></span><select></select></div>');d.firstChild.textContent=r[0];const sel=d.lastChild;sel.appendChild(new Option("Elige…",""));(r[2]||q.o).forEach(o=>sel.appendChild(new Option(o,o)));c.b.appendChild(d);R.push([d,sel,r[1]])});
+ c.btn.onclick=()=>{let h=0,bad=[];R.forEach(([d,s,a])=>{const ok=s.value===a;if(ok)h++;else{bad.push(d.firstChild.textContent+": "+a);const x=el('<em class="cr"></em>');x.textContent="Correcto: "+a;d.appendChild(x)}d.classList.add(ok?"g":"b")});end(c,q.t,h/R.length,h===R.length?"Todo correcto.":h+" de "+R.length+" correctas. Las respuestas correctas aparecen en rojo bajo cada fila fallada.",bad.join(" | "))};
+ return c}
+function cloze(q){const c=card(q.t,q.s),p=el('<div class="cl"></div>'),X=[];
+ q.x.split(/\{(\d)\}/).forEach((t,i)=>{if(i%2===0)p.append(t);else{const s=document.createElement("select");s.appendChild(new Option("…",""));q.o.forEach(o=>s.appendChild(new Option(o,o)));p.append(s);X.push([s,q.a[+t]])}});
+ c.b.appendChild(p);
+ c.btn.onclick=()=>{let h=0;X.forEach(([s,a])=>{const ok=s.value===a;if(ok)h++;s.classList.add(ok?"g":"b")});end(c,q.t,h/X.length,h===X.length?"Todo correcto.":h+" de "+X.length+" correctas. En orden, las respuestas eran: "+q.a.join(", ")+".",q.a.join(", "))};
+ return c}
+function txt(q){const c=card(q.t,q.s),i=el('<input type="text" placeholder="Escribe tu respuesta">');c.b.appendChild(i);
+ c.btn.onclick=()=>{const v=norm(i.value),ok=q.a.some(r=>new RegExp(r).test(v));end(c,q.t,ok?1:0,ok?"Correcto. "+q.m:"Respuesta esperada: "+q.m,q.m)};
+ return c}
+function ord(q){const c=card(q.t,q.s),ch=el('<div class="chips"></div>'),sq=el('<div class="seq"></div>'),n=q.i.length;c.b.append(ch,sq);let pk=[];
+ const draw=()=>{sq.innerHTML="";pk.forEach((t,i)=>{const d=document.createElement("div");d.textContent=(i+1)+". "+t;sq.appendChild(d)});ch.querySelectorAll("button").forEach(b=>b.disabled=pk.includes(b.textContent))};
+ sh(q.i).forEach(t=>{const b=el('<button class="chip"></button>');b.textContent=t;b.onclick=()=>{pk.push(t);draw()};ch.appendChild(b)});
+ const rs=el('<button class="btn s">Reiniciar</button>');rs.onclick=()=>{pk=[];draw()};c.querySelector(".a").appendChild(rs);
+ c.btn.onclick=()=>{
+  const h=pk.filter((t,i)=>t===q.i[i]).length;end(c,q.t,h/n,h===n?"Orden correcto.":h+" de "+n+" en su lugar. Orden correcto: "+q.i.join(" → "),q.i.join(" → "))};
+ return c}
+const F={m:mc,r:rows,c:cloze,t:txt,o:ord};
+function build(q,i){const c=F[q.k](q);c.sec=i;c.q=q;const g=document.createElement("span");g.className="tag";g.textContent=q.s?"Caso":q.t==="Verdadero o falso"?"Verdadero o falso":TAG[q.k];c.insertBefore(g,c.firstChild);return c}
+function retry(c){done--;pts-=c.score;SD[c.sec]--;const k=errs.findIndex(e=>e[2]===c);if(k>-1)errs.splice(k,1);document.getElementById("res").style.display="none";const n=build(c.q,c.sec);c.replaceWith(n);upd();n.scrollIntoView({block:"center"})}
+const NL=document.getElementById("nl");
+S.forEach((s,i)=>{const m=s.h.match(/^(?:Tema (\d+)|Repaso final)\.\s*(.*)$/),sec=document.createElement("section");sec.id="t"+i;SD[i]=0;ST[i]=s.q.length;
+ const hd=el('<div class="sh"><span class="nm"></span><div><h2></h2><span class="cnt" id="sc'+i+'"></span></div></div>');
+ hd.querySelector(".nm").textContent=m[1]?m[1].padStart(2,"0"):"R";hd.querySelector("h2").textContent=m[2];sec.appendChild(hd);
+ const dt=el("<details><summary>Ver resumen del tema</summary><p></p></details>");dt.querySelector("p").textContent=s.n;sec.appendChild(dt);
+ s.q.forEach(q=>{sec.appendChild(build(q,i));N++});
+ G.appendChild(sec);
+ const li=el('<li id="n'+i+'"><a href="#t'+i+'"><b></b><span></span><em id="c'+i+'"></em></a></li>');li.querySelector("b").textContent=m[1]?m[1]:"R";li.querySelector("span").textContent=SHORT[i];NL.appendChild(li)});
+function fin(){const p=Math.round(pts/N*100),R=document.getElementById("res");R.style.display="block";
+ R.innerHTML='<span class="kick">Resultado final</span><p class="big"></p><p class="sm"></p><div></div>';
+ R.querySelector(".big").textContent=p+"%";R.querySelector(".sm").textContent=(Math.round(pts*10)/10)+" de "+N+" puntos";
+ const L=R.lastChild;
+ if(errs.length){L.innerHTML="<b>Para repasar:</b><ul></ul>";const u=L.querySelector("ul");errs.forEach(e=>{const li=document.createElement("li");li.innerHTML="<b></b><br><span></span>";li.querySelector("b").textContent=e[0];li.querySelector("span").textContent=e[1];u.appendChild(li)})}
+ else L.textContent="Sin errores.";
+ const b=el('<button class="btn">Intentar de nuevo</button>');b.onclick=()=>location.reload();R.appendChild(b);R.scrollIntoView({behavior:"smooth"})}
+upd();
+</script>
+</body>
+</html>
