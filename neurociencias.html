@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Neurociencias · Cuestionario</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2eee3;--pp:#fbf9f3;--ink:#1d2a23;--mu:#66726a;--hero:#1f4d3a;--ht:#f6f1e3;--lk:#1f4d3a;--bt:#1f4d3a;--btt:#fff;--am:#e2a62b;--amb:#fbefd0;--ok:#2f7d57;--okb:#dcefe3;--no:#b5452f;--nob:#f8e0d8;--ln:#ddd6c4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101712;--pp:#1a2520;--ink:#ece8da;--mu:#9aa79e;--hero:#17382a;--lk:#8fd6ab;--bt:#5fbf8a;--btt:#0f1d16;--am:#f0b94a;--amb:#352e1d;--ok:#5fbf8a;--okb:#1b3a2a;--no:#ff9a80;--nob:#43281f;--ln:#2f3c34;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.hero{background:var(--hero);color:var(--ht);position:relative;overflow:hidden;padding:46px 20px 64px}
+.hero svg{position:absolute;right:-50px;top:-40px;width:360px;max-width:70%;pointer-events:none}
+.hi{max-width:1040px;margin:0 auto;position:relative}
+.kick{display:block;text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;font-weight:700;color:var(--am)}
+h1{font:700 clamp(2.1rem,7vw,3.6rem)/1.04 Fraunces,Georgia,"Times New Roman",serif;margin:8px 0 14px;letter-spacing:-.02em;max-width:640px}
+.hero p{max-width:540px;margin:0;opacity:.9}
+.wrap{max-width:1040px;margin:-30px auto 0;padding:0 16px 48px;display:grid;grid-template-columns:minmax(0,1fr);gap:18px;position:relative}
+@media(min-width:900px){.wrap{grid-template-columns:230px minmax(0,1fr);gap:34px}}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;align-self:start;background:var(--pp);border:1px solid var(--ln);border-radius:16px;padding:12px;margin-top:8px}
+.ov{display:flex;align-items:center;gap:10px;font-size:.82rem;font-weight:700;margin-bottom:8px}
+.pbw{flex:1;height:7px;background:var(--ln);border-radius:6px;overflow:hidden}
+.pbw i{display:block;height:100%;width:0;background:var(--am);transition:width .3s}
+#nl{list-style:none;margin:0;padding:0;display:flex;gap:6px;overflow-x:auto}
+@media(min-width:900px){#nl{flex-direction:column;overflow:visible}}
+#nl a{display:flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;color:var(--ink);font-size:.88rem;padding:6px 10px;border-radius:10px;border:1px solid transparent}
+#nl a:hover{border-color:var(--ln)}
+#nl b{font:700 .8rem Fraunces,Georgia,serif;color:var(--am);min-width:20px}
+#nl em{margin-left:auto;font-style:normal;font-size:.75rem;color:var(--mu);flex-shrink:0;padding-left:6px}
+#nl li{min-width:0}
+#nl span{min-width:0}
+@media(min-width:900px){#nl a{white-space:normal;align-items:flex-start;line-height:1.3}#nl span{flex:1}#nl b{padding-top:1px}}
+#nl li.dn a{background:var(--okb)}
+section{margin:0 0 38px;scroll-margin-top:96px}
+.sh{display:flex;gap:14px;align-items:flex-end;margin:8px 0 10px}
+.nm{font:700 3.4rem/.8 Fraunces,Georgia,serif;color:transparent;-webkit-text-stroke:1.5px var(--am)}
+.sh h2{margin:0;font:700 1.3rem/1.2 Fraunces,Georgia,serif}
+.cnt{font-size:.78rem;color:var(--mu)}
+details{margin:8px 0 12px}
+summary{cursor:pointer;font-weight:700;font-size:.9rem;color:var(--lk)}
+details p{margin:8px 0 0;padding:12px 14px;background:var(--amb);border-left:4px solid var(--am);border-radius:4px 14px 14px 4px;font-size:.93rem}
+.q{background:var(--pp);border:1px solid var(--ln);border-radius:18px;padding:16px 16px 14px;margin:12px 0;box-shadow:0 2px 0 var(--ln)}
+.tag{display:inline-block;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--lk);background:var(--okb);padding:2px 9px;border-radius:20px;margin-bottom:8px}
+.t{margin:0 0 4px;font-weight:700;font-size:1.02rem}
+.s{margin:0 0 10px;color:var(--mu);font-size:.93rem}
+.s:empty{display:none}
+.r{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;padding:9px 12px;margin:6px 0;background:var(--bg);border-radius:12px;border:1.5px solid transparent}
+.r span{flex:1 1 55%}
+.r.g,.cl select.g{border-color:var(--ok);background:var(--okb)}
+.r.b,.cl select.b{border-color:var(--no);background:var(--nob)}
+.cr{flex-basis:100%;font-size:.86rem;color:var(--no);font-style:normal;font-weight:500}
+select,input[type=text]{font:inherit;color:var(--ink);background:var(--pp);border:1.5px solid var(--ln);border-radius:20px;padding:6px 12px;max-width:100%}
+input[type=text]{width:100%;border-radius:12px;padding:10px 14px}
+.cl{line-height:2.5}
+.cl select{margin:0 3px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{border:1.5px solid var(--ln);background:var(--bg);color:var(--ink);border-radius:20px;padding:6px 13px;font:inherit;font-size:.9rem;cursor:pointer}
+.chip:disabled{opacity:.3;cursor:default}
+.seq{min-height:44px;border:2px dashed var(--ln);border-radius:12px;padding:8px 14px;margin:10px 0}
+.o{display:block;width:100%;text-align:left;background:var(--bg);color:var(--ink);border:1.5px solid transparent;border-radius:12px;padding:10px 14px;margin:7px 0;font:inherit;cursor:pointer}
+.o:hover:not(:disabled){border-color:var(--am)}
+.o:disabled{cursor:default}
+.o.g{background:var(--okb);border-color:var(--ok)}
+.o.b{background:var(--nob);border-color:var(--no)}
+.btn{background:var(--bt);color:var(--btt);border:0;border-radius:24px;padding:9px 20px;font:inherit;font-weight:700;cursor:pointer;margin:10px 8px 0 0}
+.btn.s{background:transparent;color:var(--lk);border:1.5px solid var(--ln)}
+.fb{margin-top:10px;padding:10px 12px;border-radius:12px;font-size:.92rem}
+.fb.g{background:var(--okb)}.fb.b{background:var(--nob)}
+#res{display:none;background:var(--hero);color:var(--ht);border-radius:22px;padding:26px;margin:10px 0 20px}
+#res .big{font:700 4.2rem/1 Fraunces,Georgia,serif;margin:6px 0 0;color:var(--am)}
+#res .sm{margin:0 0 14px;opacity:.9}
+#res li{margin:9px 0}
+#res .btn{background:var(--am);color:#1d1a10}
+</style>
+</head>
+<body>
+<header class="hero">
+<svg viewBox="0 0 360 300" fill="none" aria-hidden="true"><circle cx="230" cy="130" r="120" stroke="#e2a62b" stroke-width="1.5" opacity=".55"/><circle cx="230" cy="130" r="84" stroke="#e2a62b" stroke-width="1.5" opacity=".4"/><circle cx="230" cy="130" r="48" fill="#2f7d57" opacity=".7"/><path d="M40 250 C120 170 170 270 260 200 S340 220 360 180" stroke="#f6f1e3" stroke-width="1.5" opacity=".5"/><circle cx="110" cy="205" r="7" fill="#e2a62b"/><circle cx="262" cy="200" r="5" fill="#f6f1e3" opacity=".8"/></svg>
+<div class="hi"><a href="index.html" style="display:inline-block;margin-bottom:10px;color:var(--am);text-decoration:none;font-weight:700;font-size:.85rem">← Todos los cuestionarios</a><h1>Neurociencias</h1></div>
+</header>
+<div class="wrap">
+<nav><div class="ov"><span id="pr"></span><div class="pbw"><i id="pb"></i></div></div><ul id="nl"></ul></nav>
+<main><div id="game"></div><div id="res"></div></main>
+</div>
+<script>
+const VF=["Verdadero","Falso"],SN=["Sí","No"];
+const AF=["Afasia de Broca","Afasia de Wernicke"],LOB=["Frontal","Parietal","Temporal","Occipital","Ínsula"],UNI=["Primera unidad","Segunda unidad","Tercera unidad"];
+const S=[
+{h:"Tema 1. Broca y la afasia motora: el caso de Monsieur Leborgne",n:"En 1861 Paul Broca presentó el caso de Monsieur Leborgne, el paciente «Tan»: comprendía el lenguaje auditivo y no tenía parálisis en labios, lengua ni laringe, pero casi no podía articular palabras y solo repetía la sílaba «tan». La autopsia mostró una lesión en la región posterior de la tercera circunvolución frontal del hemisferio izquierdo (áreas 44 y 45 de Brodmann, hoy área de Broca). La lesión no afectaba la ejecución motora periférica (que produciría disartria), sino el programa cortical de secuenciación de los fonemas, y estableció la dominancia hemisférica izquierda para el lenguaje. La afasia de Broca es motora, expresiva o no fluente: habla lenta, dificultosa, telegráfica y agramática (faltan preposiciones, artículos y conjunciones); la comprensión auditiva se conserva relativamente y, como la conciencia del error está intacta, hay mucha frustración.",q:[
+{k:"r",t:"Caso de Leborgne: verdadero o falso",o:VF,r:[["Conservaba una adecuada comprensión del lenguaje auditivo.","Verdadero"],["Tenía parálisis en los músculos de labios, lengua y laringe.","Falso"],["Solo podía emitir de forma repetitiva la sílaba «tan».","Verdadero"],["Su lesión afectaba los mecanismos periféricos de la ejecución motora, como en la disartria.","Falso"]]},
+{k:"c",t:"Completa la localización de la lesión",o:["tercera","primera","izquierdo","derecho","44 y 45","22"],x:"La lesión estaba en la región posterior de la {0} circunvolución frontal del hemisferio {1}, que corresponde a las áreas {2} de Brodmann.",a:["tercera","izquierdo","44 y 45"]},
+{k:"r",t:"¿Es una característica de la afasia de Broca?",o:SN,r:[["Habla lenta, dificultosa y telegráfica","Sí"],["Agramatismo: pérdida de preposiciones, artículos y conjunciones","Sí"],["Comprensión auditiva relativamente preservada","Sí"],["Frustración por conciencia intacta del error","Sí"],["Habla fluida sin contenido inteligible","No"],["Anosognosia del lenguaje","No"]]},
+{k:"m",t:"¿Qué principio estableció el caso de Leborgne?",o:["La dominancia del hemisferio izquierdo para el lenguaje","El lenguaje se localiza en ambos hemisferios por igual","El habla depende de los músculos bucofonadores","La memoria se distribuye por toda la corteza"],e:"Estableció que «hablamos con el hemisferio izquierdo»."},
+{k:"t",t:"Escribe el nombre con el que se conoce a Monsieur Leborgne en la historia de la medicina.",a:["tan"],m:"El paciente «Tan»."}]},
+{h:"Tema 2. Wernicke y la afasia sensorial",n:"En 1874 Carl Wernicke describió pacientes que articulaban con facilidad y ritmo, pero no comprendían el lenguaje hablado. Situó la lesión en la región posterior de la primera circunvolución temporal superior del hemisferio izquierdo (área 22 de Brodmann), adyacente a la corteza auditiva primaria: allí las señales acústicas se transforman en representaciones léxicas con significado. La afasia de Wernicke es sensorial, receptiva o fluente: habla fluida, copiosa y bien articulada pero sin contenido inteligible («ensalada de palabras»), con parafasias (sustituciones fonémicas o semánticas) y neologismos (palabras inexistentes); la comprensión y la repetición están muy alteradas y suele haber anosognosia del lenguaje.",q:[
+{k:"r",t:"¿Afasia de Broca o afasia de Wernicke?",o:AF,r:[["Habla fluida, copiosa y bien articulada, pero sin contenido informativo inteligible","Afasia de Wernicke"],["Habla lenta, dificultosa y telegráfica","Afasia de Broca"],["Comprensión auditiva profundamente alterada","Afasia de Wernicke"],["Comprensión auditiva relativamente preservada","Afasia de Broca"],["Falta de conciencia del propio déficit (anosognosia)","Afasia de Wernicke"],["Altos niveles de frustración por la conciencia del error","Afasia de Broca"],["Afasia sensorial, receptiva o fluente","Afasia de Wernicke"],["Afasia motora, expresiva o no fluente","Afasia de Broca"]]},
+{k:"r",t:"¿Qué término describe cada fenómeno?",o:["Parafasias","Neologismos","Ensalada de palabras","Anosognosia del lenguaje"],r:[["Sustituciones fonémicas o semánticas","Parafasias"],["Invención de palabras inexistentes","Neologismos"],["Habla fluida sin contenido informativo inteligible","Ensalada de palabras"],["Falta de conciencia del propio déficit comunicativo","Anosognosia del lenguaje"]]},
+{k:"c",t:"Completa la localización de la lesión",o:["temporal","frontal","22","44"],x:"Wernicke situó la lesión en la región posterior de la primera circunvolución {0} superior del hemisferio izquierdo, que corresponde al área {1} de Brodmann.",a:["temporal","22"]},
+{k:"m",t:"¿Qué función cumple la región que describió Wernicke?",o:["Transformar las señales acústicas en representaciones léxicas con significado","Programar la secuencia de movimientos del habla","Regular el estado de vigilia","Procesar la información visual primaria"],e:"Es el centro donde las señales acústicas se convierten en representaciones léxicas con significado."},
+{k:"t",t:"Completa: el habla fluida pero sin contenido informativo se conoce como «ensalada de ______».",a:["palabras"],m:"Ensalada de palabras."}]},
+{h:"Tema 3. Modelo de desconexión y afasia de conducción",n:"Wernicke postuló que el lenguaje resulta de la interacción secuencial entre centros especializados conectados por vías de sustancia blanca. Predijo que lesionar el fascículo arqueado, el haz de fibras mielinizadas que une el área temporal de Wernicke con el área frontal de Broca, desconectaría ambos centros y produciría la afasia de conducción: habla espontánea fluida y comprensión auditiva intacta, pero incapacidad electiva y severa para repetir palabras oídas, porque la información comprendida atrás no llega al área anterior para su programación motora.",q:[
+{k:"o",t:"Ordena la ruta de la información para repetir una palabra oída",i:["Las señales acústicas se transforman en representaciones léxicas con significado (área de Wernicke)","La información comprendida viaja por el fascículo arqueado","El área de Broca la programa para su ejecución motora"]},
+{k:"r",t:"Afasia de conducción: verdadero o falso",o:VF,r:[["Se produce por una lesión del fascículo arqueado.","Verdadero"],["El habla espontánea es fluida.","Verdadero"],["La comprensión auditiva está intacta.","Verdadero"],["La incapacidad principal es comprender el lenguaje hablado.","Falso"],["La dificultad severa es repetir palabras oídas.","Verdadero"]]},
+{k:"m",t:"¿Qué conecta el fascículo arqueado?",o:["El área temporal de Wernicke con el área frontal de Broca","La corteza visual con la corteza auditiva","El tronco cerebral con la médula","Los dos hemisferios entre sí"],e:"Es el haz de fibras mielinizadas que une el área de Wernicke con el área de Broca."},
+{k:"c",t:"Completa el texto",o:["blanca","gris","fascículo","núcleo","conducción","Broca"],x:"Wernicke postuló que los centros del lenguaje están conectados por vías de sustancia {0}. Si se lesiona el {1} arqueado, aparece la afasia de {2}.",a:["blanca","fascículo","conducción"]}]},
+{h:"Tema 4. Hughlings Jackson: organización jerárquica y disolución",n:"John Hughlings Jackson contrapuso a los «diagramistas» una visión evolutiva y jerárquica del sistema nervioso con tres niveles: inferior (médula y tronco cerebral), medio (corteza motora y sensorial) y superior (lóbulos frontales y corteza asociativa). Principio de disolución: una lesión en los niveles superiores destruye los componentes voluntarios, reflexivos y complejos de la conducta y libera o desinhibe respuestas automáticas y emocionales de los niveles inferiores. Un síntoma no refleja la «función del área destruida», sino la actividad del tejido restante reorganizado a un nivel inferior.",q:[
+{k:"r",t:"¿A qué nivel jerárquico pertenece cada estructura?",o:["Nivel inferior","Nivel medio","Nivel superior"],r:[["Médula y tronco cerebral","Nivel inferior"],["Corteza motora y sensorial","Nivel medio"],["Lóbulos frontales y corteza asociativa","Nivel superior"]]},
+{k:"m",t:"En el principio de disolución de Jackson, una lesión en los niveles superiores provoca…",o:["La liberación o desinhibición de respuestas automáticas y emocionales de los niveles inferiores","La desaparición de todas las conductas automáticas","El aumento de los componentes voluntarios","Que otras áreas asuman la función sin cambios"],e:"Se pierden los componentes voluntarios y complejos, y se liberan respuestas automáticas y emocionales."},
+{k:"r",t:"Jackson: verdadero o falso",o:VF,r:[["Propuso una visión evolutiva y jerárquica del sistema nervioso.","Verdadero"],["Un síntoma refleja la función del área destruida.","Falso"],["Un síntoma refleja la actividad del tejido restante reorganizado a un nivel inferior.","Verdadero"]]},
+{k:"t",t:"Escribe cómo se llama el proceso por el que una lesión en niveles superiores destruye los componentes voluntarios y complejos de la conducta.",a:["disoluc"],m:"Disolución."}]},
+{h:"Tema 5. Kurt Goldstein: actitud abstracta y reacción catastrófica",n:"Al estudiar a soldados heridos en la Primera Guerra Mundial, Kurt Goldstein aplicó los principios de la Gestalt a la neuropsicología clínica. Demostró que las lesiones corticales (sobre todo frontales) no causan simples pérdidas de recuerdos aislados, sino la quiebra de la actitud abstracta: capacidad de conceptualizar, planificar, aislar lo esencial y pensar en términos de posibilidad. El paciente queda en una actitud concreta, esclavo del estímulo inmediato. Ante exigencias abstractas que no puede procesar sufre la reacción catastrófica: desorganización emocional severa e incontrolable con angustia.",q:[
+{k:"r",t:"¿Actitud abstracta o actitud concreta?",o:["Actitud abstracta","Actitud concreta"],r:[["Capacidad de conceptualizar, planificar y aislar lo esencial","Actitud abstracta"],["Pensar en términos de posibilidad","Actitud abstracta"],["Quedar esclavo del estímulo inmediato","Actitud concreta"]]},
+{k:"o",t:"Ordena cómo se llega a la reacción catastrófica",i:["Una lesión cortical quiebra la actitud abstracta","El paciente queda replegado en una actitud concreta","Se le plantea una exigencia abstracta que no puede procesar","Sufre una desorganización emocional con angustia"]},
+{k:"m",t:"¿Qué es la reacción catastrófica?",o:["Una desorganización emocional severa e incontrolable, con angustia, ante exigencias abstractas que el paciente ya no puede procesar","La pérdida total de la memoria","Una parálisis de los músculos del habla","Un estado de coma"],e:"Aparece cuando se confronta al paciente con exigencias abstractas que ya no puede procesar."},
+{k:"r",t:"Goldstein: verdadero o falso",o:VF,r:[["Estudió masivamente a soldados heridos en la Primera Guerra Mundial.","Verdadero"],["Aplicó los principios de la Psicología de la Gestalt a la neuropsicología clínica.","Verdadero"],["Para él, las lesiones corticales solo causan pérdidas de recuerdos aislados.","Falso"]]}]},
+{h:"Tema 6. Karl Lashley: acción de masa y equipotencialidad",n:"Con experimentos de entrenamiento en laberintos con ratas y posterior extirpación quirúrgica controlada de masa cerebral, Karl Lashley cuestionó la localización puntual de los engramas de memoria. Ley de acción de masa: el deterioro del aprendizaje y la memoria es proporcional a la cantidad total de tejido cortical destruido, sin importar la ubicación de la lesión. Ley de equipotencialidad: las áreas asociativas de la corteza pueden asumir las funciones de un área dañada.",q:[
+{k:"r",t:"¿Ley de acción de masa o ley de equipotencialidad?",o:["Ley de acción de masa","Ley de equipotencialidad"],r:[["El deterioro es proporcional a la cantidad total de tejido cortical destruido","Ley de acción de masa"],["Las áreas asociativas pueden asumir la función de un área dañada","Ley de equipotencialidad"],["El deterioro es independiente de la ubicación específica de la lesión","Ley de acción de masa"]]},
+{k:"m",t:"¿Cómo llegó Lashley a sus leyes?",o:["Entrenando ratas en laberintos y extirpando quirúrgicamente masa cerebral de forma controlada","Estudiando la autopsia de pacientes afásicos","Observando soldados heridos en la guerra","Estimulando la corteza con electrodos en humanos"],e:"Usó entrenamiento en laberintos con ratas y extirpación quirúrgica controlada."},
+{k:"m",t:"¿Qué cuestionó Lashley con sus experimentos?",o:["La localización puntual de los engramas de memoria","La existencia de la corteza cerebral","La dominancia del hemisferio izquierdo para el lenguaje","El papel del fascículo arqueado"],e:"Cuestionó que la memoria estuviera en un punto específico de la corteza."}]},
+{h:"Tema 7. Luria: el sistema funcional complejo",n:"Aleksandr R. Luria (1902–1977), médico y psicólogo soviético, es considerado el padre de la neuropsicología contemporánea. Superó la dicotomía entre localizacionistas y holistas con el concepto de sistemas funcionales complejos. Un proceso mental superior (lectura, memoria, cálculo) no está en una zona delimitada: es una red dinámica de estructuras cerebrales anatómicamente distantes y especializadas que trabajan de forma concertada. Si un eslabón se destruye, la tarea completa se altera, pero la red puede reorganizarse para lograr el mismo objetivo por vías alternativas.",q:[
+{k:"c",t:"Completa el texto",o:["red","anatómicamente","aislada","funcionalmente"],x:"Para Luria, un proceso mental superior es una {0} dinámica de estructuras cerebrales {1} distantes que trabajan de forma concertada.",a:["red","anatómicamente"]},
+{k:"r",t:"Luria: verdadero o falso",o:VF,r:[["Es considerado el padre de la neuropsicología contemporánea.","Verdadero"],["Superó la dicotomía entre localizacionistas y holistas con el concepto de sistemas funcionales complejos.","Verdadero"],["Si se destruye un eslabón de la red, esta no puede reorganizarse.","Falso"]]},
+{k:"m",t:"Si se destruye un eslabón de un sistema funcional complejo, ¿qué ocurre?",o:["La tarea completa se altera, pero la red puede reorganizarse por vías alternativas","La función desaparece para siempre","Solo se pierde el eslabón dañado","El resto del cerebro deja de funcionar"],e:"La red puede reorganizarse dinámicamente para lograr el mismo objetivo."},
+{k:"t",t:"Completa el concepto de Luria: sistemas ______ complejos.",a:["funcional"],m:"Sistemas funcionales complejos."}]},
+{h:"Tema 8. Las tres unidades funcionales del cerebro",n:"Luria dividió el sistema nervioso central en tres unidades interdependientes. Primera: tronco cerebral, formación reticular activadora ascendente (SARA), diencéfalo y sistema límbico; regula el tono cortical, la vigilia y la alerta; su lesión produce somnolencia, desorganización del ciclo sueño-vigilia, apatía o coma. Segunda: regiones posteriores de la corteza (occipital, temporal y parietal); obtiene, recibe, analiza, codifica y almacena la información sensorial; su lesión produce síndromes agnósicos y déficits perceptivos. Tercera: regiones anteriores (lóbulos frontales y córtex prefrontal); programa, regula, ejecuta y verifica la conducta intencional; su lesión produce síndrome disejecutivo, impulsividad, apraxias y pérdida del control inhibitorio.",q:[
+{k:"r",t:"¿Qué unidad funcional corresponde a cada estructura o función?",o:UNI,r:[["Tronco cerebral, formación reticular, diencéfalo y sistema límbico","Primera unidad"],["Regiones posteriores de la corteza: lóbulos occipital, temporal y parietal","Segunda unidad"],["Lóbulos frontales y córtex prefrontal","Tercera unidad"],["Regula el tono cortical, la vigilia y los niveles de alerta","Primera unidad"],["Recepción, análisis, codificación y almacenamiento de información sensorial","Segunda unidad"],["Programación, regulación, ejecución y verificación de la conducta intencional","Tercera unidad"]]},
+{k:"r",t:"¿Qué unidad funcional está afectada en cada caso?",o:UNI,r:[["Somnolencia, desorganización del ciclo sueño-vigilia, apatía o coma","Primera unidad"],["Síndromes agnósicos y déficits perceptivos específicos","Segunda unidad"],["Síndrome disejecutivo, impulsividad, apraxias y pérdida del control inhibitorio","Tercera unidad"]]},
+{k:"m",t:"¿Qué unidad funcional regula el estado de vigilia y los niveles de alerta (arousal)?",o:["La primera","La segunda","La tercera","Ninguna de las tres"],e:"La primera unidad regula el tono cortical, la vigilia y la alerta."},
+{k:"t",t:"Escribe la sigla de la Formación Reticular Activadora Ascendente.",a:["sara"],m:"SARA."}]},
+{h:"Tema 9. Las tres leyes de la organización cortical",n:"La actividad de la segunda y tercera unidad se rige por tres leyes. Estructuración jerárquica: la corteza tiene áreas primarias (proyección sensorial o motora), secundarias (asociación modal específica) y terciarias (integración multimodal compleja); en la infancia las inferiores construyen a las superiores y en el adulto las terciarias ejercen control descendente. Especificidad decreciente: al ascender hacia las terciarias el procesamiento es altamente integrado e inespecífico (conceptos y relaciones espaciales, no estímulos visuales o auditivos puros). Lateralización creciente: al ascender aumenta la diferenciación funcional entre ambos hemisferios.",q:[
+{k:"r",t:"¿Qué ley de la organización cortical describe cada frase?",o:["Estructuración jerárquica","Especificidad decreciente","Lateralización creciente"],r:[["En el adulto, las áreas terciarias ejercen control descendente sobre las inferiores","Estructuración jerárquica"],["Las áreas terciarias procesan conceptos y relaciones espaciales, no estímulos visuales o auditivos puros","Especificidad decreciente"],["Al ascender hacia las áreas terciarias aumenta la diferenciación funcional entre ambos hemisferios","Lateralización creciente"],["En la infancia, las áreas inferiores construyen a las superiores","Estructuración jerárquica"]]},
+{k:"r",t:"¿Áreas primarias, secundarias o terciarias?",o:["Áreas primarias","Áreas secundarias","Áreas terciarias"],r:[["Proyección sensorial o motora","Áreas primarias"],["Asociación modal específica","Áreas secundarias"],["Integración multimodal compleja","Áreas terciarias"]]},
+{k:"o",t:"Ordena los niveles de la corteza, de la proyección sensorial o motora a la integración multimodal",i:["Áreas primarias","Áreas secundarias","Áreas terciarias"]},
+{k:"m",t:"Al ascender de las áreas primarias a las terciarias, el procesamiento de la información se vuelve…",o:["Altamente integrado e inespecífico","Más específico para cada sentido","Exclusivamente motor","Idéntico en ambos hemisferios"],e:"Es la ley de la especificidad decreciente."}]},
+{h:"Tema 10. Topografía neocortical: los lóbulos cerebrales",n:"El córtex se divide en cuatro lóbulos visibles en la cara lateral y un quinto lóbulo interno, la ínsula. Frontal: anterior a la cisura central y superior a la lateral; control motor primario, programación ejecutiva, inhibición de impulsos, atención de trabajo y habla (área de Broca). Parietal: posterior a la cisura central y superior a la lateral; tacto, dolor, temperatura, propiocepción, integración visuoespacial y esquema corporal. Temporal: inferior a la cisura lateral y anterior al occipital; audición primaria, decodificación semántica (área de Wernicke), memoria explícita (hipocampo) y procesamiento afectivo. Occipital: región posterior delimitada por la cisura parietooccipital; visión primaria (V1) y análisis de forma, color y movimiento. Ínsula: en el fondo de la cisura de Silvio; interocepción, gusto, integración visceral, dolor y regulación autonómica emocional.",q:[
+{k:"r",t:"¿Qué lóbulo realiza cada función?",o:LOB,r:[["Programación ejecutiva e inhibición de impulsos","Frontal"],["Propiocepción, esquema corporal e integración visuoespacial","Parietal"],["Memoria explícita (hipocampo)","Temporal"],["Recepción y procesamiento visual primario (V1)","Occipital"],["Procesamiento interoceptivo, gusto y regulación autonómica emocional","Ínsula"],["Área de Broca","Frontal"],["Área de Wernicke","Temporal"],["Tacto, dolor y temperatura","Parietal"]]},
+{k:"r",t:"¿Qué lóbulo se ubica así?",o:LOB,r:[["Anterior a la cisura central y superior a la cisura lateral","Frontal"],["Posterior a la cisura central y superior a la cisura lateral","Parietal"],["Inferior a la cisura lateral y anterior al lóbulo occipital","Temporal"],["Región posterior del encéfalo, delimitada por la cisura parietooccipital","Occipital"],["Corteza profunda ubicada en el fondo de la cisura de Silvio","Ínsula"]]},
+{k:"m",t:"¿Cuántos lóbulos son visibles en la cara lateral del córtex y cuál es el lóbulo interno?",o:["Cuatro; el interno es la ínsula","Tres; el interno es el temporal","Cinco; el interno es el frontal","Cuatro; el interno es el occipital"],e:"Hay cuatro lóbulos visibles en la cara lateral y un quinto interno: la ínsula."},
+{k:"c",t:"Completa el texto",o:["Silvio","Rolando","opérculos","hemisferios"],x:"La ínsula está en el fondo de la cisura de {0}; para verla hay que retirar los {1}.",a:["Silvio","opérculos"]},
+{k:"r",t:"Lóbulos: verdadero o falso",o:VF,r:[["El lóbulo temporal participa en el procesamiento afectivo y emocional.","Verdadero"],["El lóbulo occipital se encarga del tacto y la temperatura.","Falso"],["En el lóbulo occipital se analizan forma, color y movimiento.","Verdadero"]]}]},
+{h:"Repaso final. Todo junto",n:"Aplica lo visto: relaciona a cada autor con su aporte, identifica el tipo de afasia en cada caso y reconoce qué unidad funcional está afectada.",q:[
+{k:"r",t:"¿Qué autor realizó cada aporte?",o:["Broca","Wernicke","Jackson","Goldstein","Lashley","Luria"],r:[["Presentó en 1861 el caso del paciente «Tan»","Broca"],["Describió en 1874 la afasia sensorial y postuló la hipótesis de desconexión","Wernicke"],["Formuló el principio de disolución","Jackson"],["Describió la pérdida de la actitud abstracta y la reacción catastrófica","Goldstein"],["Formuló las leyes de acción de masa y equipotencialidad","Lashley"],["Propuso las tres unidades funcionales y los sistemas funcionales complejos","Luria"]]},
+{k:"r",t:"¿Qué tipo de afasia describe cada caso?",o:["Afasia de Broca","Afasia de Wernicke","Afasia de conducción"],r:[["Habla fluida y comprensión intacta, pero no puede repetir palabras que oye","Afasia de conducción"],["Habla lenta y telegráfica; comprende lo que oye y se frustra por no poder hablar","Afasia de Broca"],["Habla fluida pero incomprensible, y no se da cuenta de su déficit","Afasia de Wernicke"]]},
+{k:"m",t:"Un paciente presenta impulsividad, apraxias y pérdida del control inhibitorio. ¿Qué unidad funcional de Luria está afectada?",o:["La tercera unidad","La primera unidad","La segunda unidad","Ninguna"],e:"Esos síntomas corresponden a la lesión de las regiones anteriores: lóbulos frontales y córtex prefrontal."},
+{k:"m",t:"Un paciente sufre somnolencia, apatía y desorganización del ciclo sueño-vigilia. ¿Qué unidad funcional está afectada?",o:["La primera unidad","La segunda unidad","La tercera unidad","Ninguna"],e:"La primera unidad regula el tono cortical, la vigilia y la alerta."}]}
+];
+function mc(q){const c=card(q.t,"Opción múltiple");c.querySelector(".a").remove();
+ sh(q.o.map((t,i)=>({t,c:i===0}))).forEach(o=>{const b=el('<button class="o"></button>');b.textContent=o.t;b.onclick=()=>{c.b.querySelectorAll(".o").forEach(x=>{x.disabled=true;if(x.textContent===q.o[0])x.classList.add("g")});if(!o.c)b.classList.add("b");end(c,q.t,o.c?1:0,o.c?"Correcto. "+q.e:"Incorrecto. Respuesta correcta: "+q.o[0]+". "+q.e,q.o[0])};c.b.appendChild(b)});return c}
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const el=h=>{const d=document.createElement("div");d.innerHTML=h;return d.firstElementChild};
+let N=0,done=0,pts=0,errs=[];const SD=[],ST=[];const SHORT=["Broca","Wernicke","Desconexión","Jackson","Goldstein","Lashley","Luria: sistemas","Tres unidades","Tres leyes","Lóbulos","Repaso final"],TAG={m:"Opción múltiple",c:"Completar",t:"Respuesta escrita",o:"Ordenar",r:"Clasificar o relacionar"};
+const G=document.getElementById("game");
+function upd(){document.getElementById("pr").textContent=done+" / "+N;document.getElementById("pb").style.width=(done/N*100)+"%";S.forEach((s,i)=>{if(SD[i]===undefined)return;document.getElementById("c"+i).textContent=SD[i]+"/"+ST[i];document.getElementById("sc"+i).textContent=SD[i]+" de "+ST[i]+" resueltas";document.getElementById("n"+i).classList.toggle("dn",SD[i]===ST[i])});if(done===N)fin()}
+function card(t,s){const c=el('<div class="q"><p class="t"></p><p class="s"></p><div class="b"></div><div class="a"></div><div class="fb" style="display:none"></div></div>');c.querySelector(".t").textContent=t;c.querySelector(".s").textContent=s||"";c.b=c.querySelector(".b");c.btn=el('<button class="btn">Comprobar</button>');c.querySelector(".a").appendChild(c.btn);return c}
+function end(c,t,s,msg,det){c.querySelectorAll("select,input,.chip,.o").forEach(x=>x.disabled=true);const ab=c.querySelector(".a");if(ab)ab.remove();const f=c.querySelector(".fb");f.style.display="block";f.className="fb "+(s===1?"g":"b");f.textContent=msg;done++;pts+=s;c.score=s;SD[c.sec]++;if(s<1){errs.push([t,det,c]);const rb=el('<button class="btn s">Reiniciar esta pregunta</button>');rb.onclick=()=>retry(c);c.appendChild(rb)}upd()}
+function rows(q){const c=card(q.t,q.s),R=[];if(q.svg)c.b.appendChild(el(q.svg));
+ sh(q.r).forEach(r=>{const d=el('<div class="r"><span></span><select></select></div>');d.firstChild.textContent=r[0];const sel=d.lastChild;sel.appendChild(new Option("Elige…",""));(r[2]||q.o).forEach(o=>sel.appendChild(new Option(o,o)));c.b.appendChild(d);R.push([d,sel,r[1]])});
+ c.btn.onclick=()=>{let h=0,bad=[];R.forEach(([d,s,a])=>{const ok=s.value===a;if(ok)h++;else{bad.push(d.firstChild.textContent+": "+a);const x=el('<em class="cr"></em>');x.textContent="Correcto: "+a;d.appendChild(x)}d.classList.add(ok?"g":"b")});end(c,q.t,h/R.length,h===R.length?"Todo correcto.":h+" de "+R.length+" correctas. Las respuestas correctas aparecen en rojo bajo cada fila fallada.",bad.join(" | "))};
+ return c}
+function cloze(q){const c=card(q.t,q.s),p=el('<div class="cl"></div>'),X=[];
+ q.x.split(/\{(\d)\}/).forEach((t,i)=>{if(i%2===0)p.append(t);else{const s=document.createElement("select");s.appendChild(new Option("…",""));q.o.forEach(o=>s.appendChild(new Option(o,o)));p.append(s);X.push([s,q.a[+t]])}});
+ c.b.appendChild(p);
+ c.btn.onclick=()=>{let h=0;X.forEach(([s,a])=>{const ok=s.value===a;if(ok)h++;s.classList.add(ok?"g":"b")});end(c,q.t,h/X.length,h===X.length?"Todo correcto.":h+" de "+X.length+" correctas. En orden, las respuestas eran: "+q.a.join(", ")+".",q.a.join(", "))};
+ return c}
+function txt(q){const c=card(q.t,q.s),i=el('<input type="text" placeholder="Escribe tu respuesta">');c.b.appendChild(i);
+ c.btn.onclick=()=>{const v=norm(i.value),ok=q.a.some(r=>new RegExp(r).test(v));end(c,q.t,ok?1:0,ok?"Correcto. "+q.m:"Respuesta esperada: "+q.m,q.m)};
+ return c}
+function ord(q){const c=card(q.t,q.s),ch=el('<div class="chips"></div>'),sq=el('<div class="seq"></div>'),n=q.i.length;c.b.append(ch,sq);let pk=[];
+ const draw=()=>{sq.innerHTML="";pk.forEach((t,i)=>{const d=document.createElement("div");d.textContent=(i+1)+". "+t;sq.appendChild(d)});ch.querySelectorAll("button").forEach(b=>b.disabled=pk.includes(b.textContent))};
+ sh(q.i).forEach(t=>{const b=el('<button class="chip"></button>');b.textContent=t;b.onclick=()=>{pk.push(t);draw()};ch.appendChild(b)});
+ const rs=el('<button class="btn s">Reiniciar</button>');rs.onclick=()=>{pk=[];draw()};c.querySelector(".a").appendChild(rs);
+ c.btn.onclick=()=>{
+  const h=pk.filter((t,i)=>t===q.i[i]).length;end(c,q.t,h/n,h===n?"Orden correcto.":h+" de "+n+" en su lugar. Orden correcto: "+q.i.join(" → "),q.i.join(" → "))};
+ return c}
+const F={m:mc,r:rows,c:cloze,t:txt,o:ord};
+function build(q,i){const c=F[q.k](q);c.sec=i;c.q=q;const g=document.createElement("span");g.className="tag";g.textContent=q.s?"Caso":q.t==="Verdadero o falso"?"Verdadero o falso":TAG[q.k];c.insertBefore(g,c.firstChild);return c}
+function retry(c){done--;pts-=c.score;SD[c.sec]--;const k=errs.findIndex(e=>e[2]===c);if(k>-1)errs.splice(k,1);document.getElementById("res").style.display="none";const n=build(c.q,c.sec);c.replaceWith(n);upd();n.scrollIntoView({block:"center"})}
+const NL=document.getElementById("nl");
+S.forEach((s,i)=>{const m=s.h.match(/^(?:Tema (\d+)|Repaso final)\.\s*(.*)$/),sec=document.createElement("section");sec.id="t"+i;SD[i]=0;ST[i]=s.q.length;
+ const hd=el('<div class="sh"><span class="nm"></span><div><h2></h2><span class="cnt" id="sc'+i+'"></span></div></div>');
+ hd.querySelector(".nm").textContent=m[1]?m[1].padStart(2,"0"):"R";hd.querySelector("h2").textContent=m[2];sec.appendChild(hd);
+ const dt=el("<details><summary>Ver resumen del tema</summary><p></p></details>");dt.querySelector("p").textContent=s.n;sec.appendChild(dt);
+ s.q.forEach(q=>{sec.appendChild(build(q,i));N++});
+ G.appendChild(sec);
+ const li=el('<li id="n'+i+'"><a href="#t'+i+'"><b></b><span></span><em id="c'+i+'"></em></a></li>');li.querySelector("b").textContent=m[1]?m[1]:"R";li.querySelector("span").textContent=SHORT[i];NL.appendChild(li)});
+function fin(){const p=Math.round(pts/N*100),R=document.getElementById("res");R.style.display="block";
+ R.innerHTML='<span class="kick">Resultado final</span><p class="big"></p><p class="sm"></p><div></div>';
+ R.querySelector(".big").textContent=p+"%";R.querySelector(".sm").textContent=(Math.round(pts*10)/10)+" de "+N+" puntos";
+ const L=R.lastChild;
+ if(errs.length){L.innerHTML="<b>Para repasar:</b><ul></ul>";const u=L.querySelector("ul");errs.forEach(e=>{const li=document.createElement("li");li.innerHTML="<b></b><br><span></span>";li.querySelector("b").textContent=e[0];li.querySelector("span").textContent=e[1];u.appendChild(li)})}
+ else L.textContent="Sin errores.";
+ const b=el('<button class="btn">Intentar de nuevo</button>');b.onclick=()=>location.reload();R.appendChild(b);R.scrollIntoView({behavior:"smooth"})}
+upd();
+</script>
+</body>
+</html>
